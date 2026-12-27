@@ -274,10 +274,10 @@ window.DATA = {
   ],
 
   skills: [
-    { ico:"\u{1F549}\uFE0F", name:"Gayatri Mantra", desc:"Vedon ka saar \u2014 \'Om bhur bhuvah svah...\'" },
-    { ico:"\u{1F64F}", name:"Hanuman Chalisa", desc:"Sankat se raksha ke liye Hanuman ji ki stuti." },
-    { ico:"\u{1F531}", name:"Mahamrityunjaya Mantra", desc:"Rog aur bhay se mukti ke liye Shiv mantra." },
-    { ico:"\u{1F4D6}", name:"Gita Saar", desc:"Shrimad Bhagavad Gita ke 18 adhyay \u2014 jeevan ka marg." }
+    { ico:"\u{1F549}\uFE0F", name:"Gayatri Mantra", desc:"Vedon ka saar \u2014 Om bhur bhuvah svah...", say:"Om bhur bhuvah svah, tat savitur varenyam, bhargo devasya dhimahi, dhiyo yo nah prachodayat." },
+    { ico:"\u{1F64F}", name:"Hanuman Chalisa", desc:"Sankat se raksha ke liye Hanuman ji ki stuti.", say:"Shri guru charan saroj raj, nij manu mukuru sudhari. Baranau raghuvar bimal jasu, jo dayaku phal chari. Buddhiheen tanu jaanike, sumirau pavan kumar. Bal buddhi vidya dehu mohi, harahu kalesh vikar. Jai Shri Ram." },
+    { ico:"\u{1F531}", name:"Mahamrityunjaya Mantra", desc:"Rog aur bhay se mukti ke liye Shiv mantra.", say:"Om tryambakam yajamahe sugandhim pushti vardhanam, urvarukamiva bandhanan mrityor mukshiya mamritat." },
+    { ico:"\u{1F4D6}", name:"Gita Saar", desc:"Shrimad Bhagavad Gita ke 18 adhyay \u2014 jeevan ka marg.", say:"Karmanye vadhikaraste ma phaleshu kadachana. Ma karmaphalahetur bhur, ma te sango stvakarmani." }
   ],
 
   hobbies: [
@@ -320,11 +320,496 @@ window.DATA = {
     { q:"Om ka matlab kya hai?", a:"Om \u2014 Pranav mantra, srishti ki pehli dhwani." }
   ],
 
+  gita: [
+    { ch:1, name:"Arjuna Vishada Yoga", verses:47,
+      summary:"Kurukshetra ke maidan mein dono senaen aamne-saamne khadi hain. Arjun apne rishtedaron, gurujon aur mitron ko dekh kar dukhi ho jata hai aur yudh se peeche hatna chahta hai. Yahi vishad (dukh) Gita ke gyan ki shuruaat hai.",
+      parts:[
+        {t:"Dhritarashtra ka prashn", d:"Adhyay ki pehli line — Dhritarashtra Sanjay se poochhta hai: 'mere putron aur Pandavon ne kya kiya?'"},
+        {t:"Dono senaon ka drishya", d:"Kaurava aur Pandava sena ka varnan, shankh-dhwani aur yudhbhumi ka drishya."},
+        {t:"Arjun ka moh", d:"Arjun apne bhai, guru, chacha aur mitron ko dekh kar vyakul ho jata hai — 'inhe main kaise maar sakta hoon?'"},
+        {t:"Dharm ka prashn", d:"Arjun kehta hai — parivar ka naash karne se dharm ka naash hoga."},
+        {t:"Vishad", d:"Arjun ka dhanush gir jata hai; woh yudh nahi karna chahta. Yahi uska vishad hai."}
+      ],
+      shlok:[{s:"धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय॥", m:"Dhritarashtra ne Sanjay se poochha — dharm-kshetra Kurukshetra mein mere putron aur Pandavon ne kya kiya?", h:"धृतराष्ट्र ने संजय से पूछा — धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से एकत्र हुए मेरे पुत्रों और पाण्डवों ने क्या किया?"}]
+    },
+    { ch:2, name:"Sankhya Yoga", verses:72,
+      summary:"Gita ka sabse mahatvapurn adhyay. Krishna Arjun ko samjhate hain ki aatma amar hai, shareer nashvar hai. Karma karo par phal ki chinta mat karo — yahi sthir buddhi ka marg hai.",
+      parts:[
+        {t:"Aatma amar hai", d:"Na jayate, na mriyate — aatma na janmti hai na marti hai. Shareer marta hai, aatma nahi."},
+        {t:"Karma ka adhikaar", d:"Karm karo, phal ki chinta mat karo — sirf karm par tumhara adhikaar hai."},
+        {t:"Sthir buddhi", d:"Jo man ko sukh-dukh mein sthir rakhta hai, wahi yogi hai."},
+        {t:"Samatva = yoga", d:"Sukh aur dukh mein samaan rehna hi asli yoga hai."},
+        {t:"Vishad ka ant", d:"Krishna Arjun ko samjhate hain ki dharm ke liye yudh karna hi uska kartavya hai."}
+      ],
+      shlok:[{s:"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।", m:"Karmanye vadhikaraste ma phaleshu kadachana — karm karo, phal ki chinta mat karo.", h:"तुम्हारा अधिकार केवल कर्म करने में है, फल में कभी नहीं।"}]
+    },
+    { ch:3, name:"Karma Yoga", verses:43,
+      summary:"Karma (kaam) kyu karna chahiye aur kaise? Bina phal ki asha ke, yajna bhaav se karma karna hi Karma Yoga hai.",
+      parts:[
+        {t:"Karma kyu zaroori hai", d:"Koi bhi insaan ek pal bhi karma bina nahi reh sakta."},
+        {t:"Nishkam karma", d:"Phal ki asha chhode bina kiya hua karm hi mukti ka marg hai."},
+        {t:"Yajna bhaav", d:"Har kaam ko yajna ki tarah karo — bina swarth ke."},
+        {t:"Shreshtha ka acharan", d:"Jo samajh mein shreshtha hai, log usi ke jaise acharan karte hain."},
+        {t:"Svadharma", d:"Apna dharm (kaam) karna dusre ke dharm se behtar hai."}
+      ],
+      shlok:[{s:"यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।", m:"Yad yad acharati shreshthas tat tadevetaro janah — shreshtha jo karta hai, log wahi karte hain.", h:"श्रेष्ठ पुरुष जो-जो आचरण करता है, अन्य लोग भी वैसा ही करते हैं।"}]
+    },
+    { ch:4, name:"Jnana Karma Sanyasa Yoga", verses:42,
+      summary:"Gyan ka mahatva. Krishna batate hain ki jab-jab dharma ki glani hoti hai, tab-tab woh avatar lete hain. Gyan guru se aur shraddha se milta hai.",
+      parts:[
+        {t:"Gyan ka mahatva", d:"Gyan sabse pavitra aur shuddh karne wala hai."},
+        {t:"Avatarvad", d:"Jab-jab dharma ki glani hoti hai, tab-tab main avatar leta hoon — sadhuon ki raksha aur duskriton ka naash."},
+        {t:"Karma aur gyan", d:"Karma ko gyan se jodo — tab woh bandhan nahi banata."},
+        {t:"Guru parampara", d:"Yeh gyan guru se shishya tak, parampara se milta hai."},
+        {t:"Shraddha", d:"Shraddha (vishwas) wale ko hi yeh gyan milta hai."}
+      ],
+      shlok:[{s:"यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।", m:"Yada yada hi dharmasya glanir bhavati bharata — jab-jab dharma ki glani hoti hai.", h:"जब-जब धर्म की हानि होती है, तब-तब मैं अवतार लेता हूँ।"}]
+    },
+    { ch:5, name:"Karma Sanyasa Yoga", verses:29,
+      summary:"Sanyas aur karma — dono ek saath. Jo sakshi bhaav se karma karta hai, wohi asli sanyasi hai.",
+      parts:[
+        {t:"Sanyas aur karma", d:"Karm ko chhodna nahi — bina aasakti ke karna hi sanyas hai."},
+        {t:"Sakshi bhaav", d:"Jo dekhta hai ki 'main nahi karta, prakriti karti hai' — wohi shant rehta hai."},
+        {t:"Brahma bhaav", d:"Sab mein Brahman ko dekhna hi sachcha gyan hai."},
+        {t:"Sukh ka raaz", d:"Jo andar se sukh paata hai, woh bahar ki cheezon mein nahi bhatakta."}
+      ],
+      shlok:[{s:"ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।", m:"Brahmany adhaya karmani sangam tyaktva karoti yah — Brahman ko arpit karke, aasakti chhod kar karma karta hai.", h:"जो सब कर्मों को ब्रह्म को अर्पित करके और आसक्ति छोड़कर करता है, वह पाप से नहीं लिप्त होता।"}]
+    },
+    { ch:6, name:"Dhyana Yoga", verses:47,
+      summary:"Man ka niyantran aur dhyaan ki vidhi. Abhyas aur vairagya se man ko vash mein karo — apne aap ko khud uthao.",
+      parts:[
+        {t:"Man ka niyantran", d:"Man chanchal hai — abhyas (practice) aur vairagya (chhodna) se vash mein aata hai."},
+        {t:"Dhyaan vidhi", d:"Ekant sthaan, saaf jagah, aasan par baith kar dhyaan lagao."},
+        {t:"Uddhared atmanatmanam", d:"Apne aap ko khud uthao — khud ka hi mitra bano, dushman nahi."},
+        {t:"Madhyam marg", d:"Na bahut khana, na bhookha rehna — santulit jeevan hi yoga hai."},
+        {t:"Yoga ka fal", d:"Dhyaan se man shant hota hai aur param shanti milti hai."}
+      ],
+      shlok:[{s:"उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।", m:"Uddhared atmanatmanam natmanam avasadayet — apne aap ko uthao, khud ko girao mat.", h:"मनुष्य को चाहिए कि वह अपने आप को स्वयं ऊपर उठाए, अपने को गिराए नहीं।"}]
+    },
+    { ch:7, name:"Jnana Vijnana Yoga", verses:30,
+      summary:"Ishwar sab kuch hai — gyan aur anubhav (vijnan). Prakriti ke 8 bhed aur maya ka varnan.",
+      parts:[
+        {t:"Prakriti ke 8 bhed", d:"Prithvi, jal, agni, vayu, aakash, man, buddhi, ahankar."},
+        {t:"Ishwar sab mein", d:"Sab kuch mere mein dhaga jaisa piroya hua hai."},
+        {t:"Maya", d:"Maya (triguna) se yeh sansar mohit hai."},
+        {t:"Bhakt ka marg", d:"Jo mujhe bhakti se jaanta hai, woh maya ke paar ho jata hai."}
+      ],
+      shlok:[{s:"मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय।", m:"Mattah parataram nanyat kinchid asti dhananjaya — mere se shreshtha kuch bhi nahi.", h:"हे धनंजय! मुझसे श्रेष्ठ और कुछ भी नहीं है।"}]
+    },
+    { ch:8, name:"Aksara Brahma Yoga", verses:28,
+      summary:"Ant samay ka smaran, Om ka jap, aur akshar Brahman. Jo ant mein smaran karta hai, woh wahi paata hai.",
+      parts:[
+        {t:"Ant samay ka smaran", d:"Ant mein jis ka smaran hota hai, wahi gati milti hai."},
+        {t:"Om ka jap", d:"Om ka uchcharan karke man ko Ishwar mein lagao."},
+        {t:"Akshar Brahman", d:"Jo kabhi nash nahi hota — wahi param dham hai."},
+        {t:"Do marg", d:"Shukla aur krishna marg — gyan aur agyan ke raste."}
+      ],
+      shlok:[{s:"ओमित्येकाक्षरं ब्रह्म।", m:"Om ity ekaksharam brahma — Om hi ek akshar Brahman hai.", h:"ओम् — यह एक अक्षर ही ब्रह्म है।"}]
+    },
+    { ch:9, name:"Raja Vidya Raja Guhya Yoga", verses:34,
+      summary:"Sabse guhya gyan — raja vidya. Bhakti ka sabse saral marg: patram, pushpam, phalam, toyam — shuddh bhaav se diya hua kuch bhi.",
+      parts:[
+        {t:"Raja vidya", d:"Yeh sabse shreshtha aur sabse guhya gyan hai."},
+        {t:"Bhakti ka marg", d:"Ananya bhakti se Ishwar sabse jaldi milte hain."},
+        {t:"Patram pushpam", d:"Bhaav se diya hua patta, phool ya jal bhi main sweekar karta hoon."},
+        {t:"Sab mein main", d:"Main sab bhuton mein hoon — jo mujhe bhakti se poojta hai, woh mujhe paata hai."}
+      ],
+      shlok:[{s:"पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।", m:"Patram pushpam phalam toyam yo me bhaktya prayachchhati — bhakti se diya patta, phool, phal ya jal main sweekar karta hoon.", h:"जो भक्त भाव से मुझे पत्ता, फूल, फल या जल अर्पित करता है — मैं उसे स्वीकार करता हूँ।"}]
+    },
+    { ch:10, name:"Vibhuti Yoga", verses:42,
+      summary:"Ishwar ki vibhutiyan — surya, chandra, agni, ved, parvat, nadi... jo bhi shreshtha aur sundar hai, woh Ishwar ka hi ansh hai.",
+      parts:[
+        {t:"Vibhutiyan", d:"Surya, chandra, agni, ved, indra, varun, parvat, nadi — sab Ishwar ki vibhutiyan hain."},
+        {t:"Yad yad vibhutimat", d:"Jo bhi shreshtha, sundar aur shaktishali hai — woh mera hi ansh hai."},
+        {t:"Ishwar ke roop", d:"Krishna apne divya roop ka varnan karte hain."}
+      ],
+      shlok:[{s:"यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा।", m:"Yad yad vibhutimat sattvam shrimad urjitam eva va — jo bhi shreshtha aur shaktishali hai, woh mera ansh hai.", h:"जो भी ऐश्वर्यशाली, सुंदर और शक्तिशाली वस्तु है — वह मेरे ही तेज का अंश है।"}]
+    },
+    { ch:11, name:"Vishvarupa Darshana Yoga", verses:55,
+      summary:"Arjun ko Ishwar ka vishvaroop darshan milta hai — anant roop, anant bhujaen. Arjun kaal aur bhay ko dekhta hai, phir bhakti se shant hota hai.",
+      parts:[
+        {t:"Vishvaroop darshan", d:"Arjun ko divya drishti milti hai aur woh Ishwar ka vishvaroop dekhta hai."},
+        {t:"Kaal roop", d:"Krishna kehte hain — main kaal hoon, lok ka kshay karne wala."},
+        {t:"Bhay aur bhakti", d:"Vishvaroop dekh kar Arjun bhaybhit hota hai, phir bhakti se shant hota hai."},
+        {t:"Kewal bhakti se", d:"Yeh roop sirf bhakti se hi jaana ja sakta hai."}
+      ],
+      shlok:[{s:"कालोऽस्मि लोकक्षयकृत्प्रवृद्धो।", m:"Kalo asmi loka-kshaya-krit pravriddho — main kaal hoon, lok ka kshay karne wala.", h:"मैं प्रवृद्ध होकर लोकों का नाश करने वाला काल हूँ।"}]
+    },
+    { ch:12, name:"Bhakti Yoga", verses:20,
+      summary:"Bhakti ka marg — Ishwar ko man se, buddhi se aur bhakti se paao. Bhakt ke 24 lakshan bataye gaye hain.",
+      parts:[
+        {t:"Bhakti ke bhed", d:"Sakar aur nirakar — dono bhakti ke marg hain."},
+        {t:"Man ko Ishwar mein lagao", d:"Jo man ko Ishwar mein sthir karta hai, wohi mukt hota hai."},
+        {t:"Bhakt ke lakshan", d:"Dayalu, kshama karne wala, ahimsa, satya, shant — aise 24 gun bhakt ke hote hain."},
+        {t:"Sharanagati", d:"Jo mujhe sharan mein aata hai, main use pap se mukti deta hoon."}
+      ],
+      shlok:[{s:"मय्यावेश्य मनो ये मां नित्ययुक्ता उपासते।", m:"Mayy aveshy man ye mam nitya-yukta upasate — man ko mujh mein lagakar jo meri upasana karte hain.", h:"जो अपने मन को मुझमें लगाकर, नित्य मुझसे जुड़े हुए मेरी उपासना करते हैं — वे मुझे शीघ्र पाते हैं।"}]
+    },
+    { ch:13, name:"Kshetra Kshetrajna Vibhaga Yoga", verses:34,
+      summary:"Kshetra (shareer) aur kshetrajna (aatma) ka bhed. Prakriti aur purush, aur gyan ke 20 lakshan.",
+      parts:[
+        {t:"Kshetra aur kshetrajna", d:"Shareer kshetra hai, aur usko jaanne wala kshetrajna (aatma) hai."},
+        {t:"Prakriti aur purush", d:"Prakriti karti hai, purush dekhta hai."},
+        {t:"Gyan ke lakshan", d:"Naman, ahimsa, kshama, satya, shuddhi — yeh gyan ke lakshan hain."},
+        {t:"Jeev aur Brahman", d:"Jeev aur param Brahman dono ek hi satta ke roop hain."}
+      ],
+      shlok:[{s:"क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत।", m:"Kshetrajnam chapi mam viddhi sarva-kshetreshu bharata — sab kshetron mein kshetrajna bhi main hi hoon.", h:"हे भारत! सभी क्षेत्रों में क्षेत्रज्ञ (आत्मा) को भी मैं ही जानो।"}]
+    },
+    { ch:14, name:"Gunatraya Vibhaga Yoga", verses:27,
+      summary:"Teen gunas — sattva, rajas, tamas. Inse kaise jeetein aur gunatit kaise banein.",
+      parts:[
+        {t:"Sattva guna", d:"Gyan, shanti aur prakash — sattva guna hai."},
+        {t:"Rajas guna", d:"Kaam, krodh aur lalach — rajas guna hai."},
+        {t:"Tamas guna", d:"Aalas, moh aur agyan — tamas guna hai."},
+        {t:"Gunatit", d:"Jo teenon gunon ke paar ho jata hai, woh mukt ho jata hai."}
+      ],
+      shlok:[{s:"सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः।", m:"Sattvam rajas tama iti gunah prakriti-sambhavah — sattva, rajas aur tamas — prakriti se utpann gunas.", h:"सत्त्व, रज और तम — ये तीनों गुण प्रकृति से उत्पन्न हैं।"}]
+    },
+    { ch:15, name:"Purushottama Yoga", verses:20,
+      summary:"Ashvattha vriksha (ulta ped), jeev aur maya, aur Purushottam (parameshwar).",
+      parts:[
+        {t:"Ashvattha vriksha", d:"Upar mool, neeche shakha wala ulta ped — yahi sansar hai."},
+        {t:"Jeev aur maya", d:"Jeev maya se bandha hai; isko kaat kar param pad paana hai."},
+        {t:"Purushottam", d:"Teenon lokon ke paar jo hai — wahi Purushottam hai."},
+        {t:"Moksha", d:"Jo Purushottam ko jaanta hai, woh mukt hota hai."}
+      ],
+      shlok:[{s:"ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम्।", m:"Urdhva-mulam adhah-shakham ashvattham prahur avyayam — upar mool aur neeche shakha wala avinashi ashvattha vriksha.", h:"ऊपर जिसका मूल और नीचे शाखाएँ हैं — उस अविनाशी अश्वत्थ वृक्ष को कहा गया है।"}]
+    },
+    { ch:16, name:"Daivasura Sampad Vibhaga Yoga", verses:24,
+      summary:"Daivik (divya) aur Asurik (rakshasi) sampatti. Daivik gun moksha dete hain, asurik gun bandhan.",
+      parts:[
+        {t:"Daivik sampatti", d:"Ahimsa, satya, kshama, shanti, dayalu — yeh divya gun hain."},
+        {t:"Asurik sampatti", d:"Dambh, mad, krodh, ahankar — yeh rakshasi gun hain."},
+        {t:"Teen dwar", d:"Kaam, krodh aur lobh — yeh teen narak ke dwar hain."},
+        {t:"Shastra ka marg", d:"Shastra ko maan kar jo chalta hai, wohi sachcha marg hai."}
+      ],
+      shlok:[{s:"दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता।", m:"Daivi sampad vimokshaya nibandhayasuri mata — daivi sampatti moksha ke liye, asuri sampatti bandhan ke liye.", h:"दैवी संपत्ति मोक्ष के लिए और आसुरी संपत्ति बंधन के लिए मानी गई है।"}]
+    },
+    { ch:17, name:"Shraddhatraya Vibhaga Yoga", verses:28,
+      summary:"Shraddha (vishwas) ke 3 bhed — sattvik, rajasik, tamasik. Ahar (bhojan), yajna, tapa aur daan ke bhi 3 bhed.",
+      parts:[
+        {t:"Shraddha ke 3 bhed", d:"Sattvik, rajasik aur tamasik shraddha."},
+        {t:"Ahar ke 3 bhed", d:"Sattvik, rajasik aur tamasik bhojan."},
+        {t:"Yajna, tapa, daan", d:"Teenon ke bhi 3 bhed hain."},
+        {t:"Om tat sat", d:"Om, tat, sat — yeh teen Brahman ke naam hain."}
+      ],
+      shlok:[{s:"सत्त्वानुरूपा सर्वस्य श्रद्धा भवति भारत।", m:"Sattvanurupa sarvasy shraddha bhavati bharata — har vyakti ki shraddha uske sattva ke anuroop hoti hai.", h:"हे भारत! हर व्यक्ति की श्रद्धा उसके स्वभाव के अनुसार होती है।"}]
+    },
+    { ch:18, name:"Moksha Sanyasa Yoga", verses:78,
+      summary:"Gita ka saar. Karma, gyan aur bhakti — teeno marg. Sharanagati ka updesh — sab dharm chhod kar mere ek sharan mein aao.",
+      parts:[
+        {t:"Gita ka saar", d:"Karm, gyan aur bhakti — teeno ek hi lakshya tak pahuchte hain."},
+        {t:"Karma ka nishkarsh", d:"Bina aasakti ke karm karo — woh moksha ka marg hai."},
+        {t:"Sharanagati", d:"Sab dharmon ko chhod kar mere ek sharan mein aao — main tumhe pap se mukti dunga."},
+        {t:"Moksha", d:"Jo is gyan ko shraddha se sunta hai, woh mukt hota hai."}
+      ],
+      shlok:[{s:"सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।", m:"Sarva-dharman parityajya mam ekam sharanam vraja — sab dharmon ko chhod kar mere ek sharan mein aao.", h:"सब धर्मों को छोड़कर मेरी एक शरण में आओ — मैं तुम्हें सब पापों से मुक्त कर दूँगा।"}]
+    }
+  ],
+
+  rigveda: [
+    { ch:1, name:"Prathama Mandal", suktas:191, verses:2006,
+      summary:"Rigveda ka sabse bada mandal. Ismein Agni, Indra, Vishnu, Usha aur Savita jaise devtaon ke sukt hain. Rigveda ka pehla mantra (1.1.1) Agni ko samarpit hai.",
+      parts:[
+        {t:"Agni Sukta (1.1)", d:"Rigveda ka pehla mantra Agni devta ko samarpit hai — Agni ko purohit aur yajna ka devta kaha gaya hai."},
+        {t:"Indra ke sukt", d:"Indra ki shakti, veerta aur vritra-vadh ka varnan."},
+        {t:"Vishnu ke teen pad (1.22)", d:"Vishnu ke teen pad (trivikram) ka varnan — teeno lok."},
+        {t:"Asya Vamasya (1.164)", d:"Riddle hymn — 'ekam sat vipra bahudha vadanti' — satya ek hai, vidwan use anek naam se kehte hain."},
+        {t:"Usha Sukta", d:"Subah ki devi Usha ke sukt."}
+      ],
+      shlok:[
+        {s:"अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम्। होतारं रत्नधातमम्॥", m:"RV 1.1.1 — Agni ki stuti, jo purohit aur yajna ke devta hain.", h:"मैं अग्नि की स्तुति करता हूँ — जो पुरोहित हैं, यज्ञ के देवता हैं, ऋत्विज हैं और रत्न देने वाले होता हैं।"},
+        {s:"एकं सद्विप्रा बहुधा वदन्ति।", m:"RV 1.164.46 — satya ek hai, vidwan use anek naam se kehte hain.", h:"सत्य एक है, पर विद्वान उसे अनेक प्रकार से कहते हैं।"}
+      ]
+    },
+    { ch:2, name:"Dwitiya Mandal", suktas:43, verses:429,
+      summary:"Sabse chhota family mandal — rishi Gritsamada ka. Ismein Agni, Indra aur Brahmanaspati ke sukt hain.",
+      parts:[
+        {t:"Rishi Gritsamada", d:"Is mandal ke rishi Gritsamada hain — family books mein se ek."},
+        {t:"Agni ke sukt", d:"Agni ki stuti aur yajna ka varnan."},
+        {t:"Indra ke sukt", d:"Indra ki veerta ka varnan."},
+        {t:"Brahmanaspati", d:"Buddhi aur vani ke devta Brahmanaspati ki stuti."}
+      ],
+      shlok:[]
+    },
+    { ch:3, name:"Tritiya Mandal", suktas:62, verses:617,
+      summary:"Rishi Vishvamitra ka mandal. Ismein duniya ka sabse mashhoor mantra — Gayatri Mantra (3.62.10) — hai.",
+      parts:[
+        {t:"Rishi Vishvamitra", d:"Is mandal ke rishi Vishvamitra hain."},
+        {t:"Gayatri Mantra (3.62.10)", d:"Savitr devta ko samarpit — 'tat savitur varenyam...'"},
+        {t:"Nadi Sukta (3.33)", d:"Vishvamitra aur nadiyon ka samvad."},
+        {t:"Agni aur Indra ke sukt", d:"Agni aur Indra ki stuti."}
+      ],
+      shlok:[
+        {s:"तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥", m:"RV 3.62.10 — Gayatri Mantra.", h:"उस सविता देवता के पूज्य तेज का हम ध्यान करते हैं — वे हमारी बुद्धि को प्रेरित करें।"}
+      ]
+    },
+    { ch:4, name:"Chaturtha Mandal", suktas:58, verses:589,
+      summary:"Rishi Vamadeva ka mandal. Ismein Indra ke sukt zyada hain.",
+      parts:[
+        {t:"Rishi Vamadeva", d:"Is mandal ke rishi Vamadeva hain."},
+        {t:"Indra ke sukt", d:"Indra ki katha aur shakti ka varnan."},
+        {t:"Agni ke sukt", d:"Agni ki stuti."},
+        {t:"Vamadeva ka gyan", d:"Rishi ke apne anubhav aur gyan."}
+      ],
+      shlok:[]
+    },
+    { ch:5, name:"Panchama Mandal", suktas:87, verses:727,
+      summary:"Rishi Atri ka mandal. Mitra-Varun aur Marut devtaon ke sukt hain.",
+      parts:[
+        {t:"Rishi Atri", d:"Is mandal ke rishi Atri hain."},
+        {t:"Mitra-Varun", d:"Mitra aur Varun devtaon ki stuti."},
+        {t:"Marut", d:"Marut devtaon (toofan ke dev) ka varnan."},
+        {t:"Agni", d:"Agni ki stuti."}
+      ],
+      shlok:[]
+    },
+    { ch:6, name:"Shashtha Mandal", suktas:75, verses:765,
+      summary:"Rishi Bharadvaja ka mandal. Indra, Agni aur Pushan ke sukt hain.",
+      parts:[
+        {t:"Rishi Bharadvaja", d:"Is mandal ke rishi Bharadvaja hain."},
+        {t:"Indra aur Agni", d:"Indra aur Agni ke sukt."},
+        {t:"Pushan", d:"Pushan — rakshak devta — ki stuti."}
+      ],
+      shlok:[]
+    },
+    { ch:7, name:"Saptama Mandal", suktas:104, verses:841,
+      summary:"Rishi Vasishtha ka mandal — sabse bada family mandal. Ismein Dasharajna (das rajaon ka yudh, 7.18) aur Mahamrityunjaya Mantra (7.59.12) hai.",
+      parts:[
+        {t:"Rishi Vasishtha", d:"Is mandal ke rishi Vasishtha hain."},
+        {t:"Dasharajna (7.18)", d:"Das rajaon ka yudh — itihas ka varnan."},
+        {t:"Varun ke sukt", d:"Varun devta ki stuti."},
+        {t:"Mahamrityunjaya Mantra (7.59.12)", d:"Tryambak (Shiv) se mrityu se mukti ki prarthana."}
+      ],
+      shlok:[
+        {s:"त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात्॥", m:"RV 7.59.12 — Mahamrityunjaya Mantra.", h:"हम त्र्यम्बक (शिव) की पूजा करते हैं, जो सुगंधित और पुष्टि बढ़ाने वाले हैं — जैसे ककड़ी बेल से मुक्त होती है, वैसे ही हमें मृत्यु से मुक्त करो और अमरत्व दो।"}
+      ]
+    },
+    { ch:8, name:"Ashtama Mandal", suktas:103, verses:1716,
+      summary:"Kanva rishi family ka mandal. Ismein Valakhilya sukt (8.49–59) aur pragatha strophes hain.",
+      parts:[
+        {t:"Kanva rishi", d:"Is mandal ke rishi Kanva hain."},
+        {t:"Valakhilya sukt (8.49–59)", d:"11 sukt ka alag samuh."},
+        {t:"Indra ke sukt", d:"Indra ki stuti."}
+      ],
+      shlok:[]
+    },
+    { ch:9, name:"Navama Mandal", suktas:114, verses:1108,
+      summary:"Poora mandal Soma Pavamana (soma ras) ko samarpit hai — Soma ka pavitrikaran.",
+      parts:[
+        {t:"Soma Pavamana", d:"Soma ras ka pavitrikaran — chhane se behna."},
+        {t:"Soma ka varnan", d:"Soma ko ghode, bail aur roshni ki dhar jaisa bataya gaya hai."},
+        {t:"Chandas ke hisaab se", d:"Sukt chhand ke hisaab se sajaaye gaye hain."}
+      ],
+      shlok:[]
+    },
+    { ch:10, name:"Dashama Mandal", suktas:191, verses:1754,
+      summary:"Sabse naya aur sabse philosophical mandal. Ismein Nasadiya Sukta (10.129), Purusha Sukta (10.90), Hiranyagarbha (10.121) aur Samjnana Sukta (10.191) hain.",
+      parts:[
+        {t:"Nasadiya Sukta (10.129)", d:"Srishti ka rahasya — 'na asat asit, na sat asit' — shuru mein na sat tha na asat."},
+        {t:"Purusha Sukta (10.90)", d:"Cosmic Purush ka yajna — uske angon se srishti."},
+        {t:"Hiranyagarbha Sukta (10.121)", d:"Hiranyagarbh — srishti ka pehla beej."},
+        {t:"Samjnana Sukta (10.191)", d:"Ekta — 'sangachchhadhvam' — saath chalo, saath bolo."},
+        {t:"Vak Sukta (10.125)", d:"Vani (Vak) ki devi ka sukt."},
+        {t:"Vivaha Sukta (10.85)", d:"Vivah ka sukt."}
+      ],
+      shlok:[
+        {s:"नासदासीन्नो सदासीत् तदानीं नासीद् रजो नो व्योमा परो यत्।", m:"RV 10.129.1 — Nasadiya Sukta ka pehla shlok.", h:"आरंभ में न असत था और न सत — न आकाश था, न उससे ऊपर कुछ।"},
+        {s:"सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्।", m:"RV 10.90.1 — Purusha Sukta ka pehla shlok.", h:"पुरुष के हज़ार सिर, हज़ार आँखें और हज़ार पैर हैं।"},
+        {s:"सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम्।", m:"RV 10.191.2 — Samjnana Sukta.", h:"साथ चलो, साथ बोलो, और तुम्हारे मन एक हों।"}
+      ]
+    }
+  ],
+
+  purana: [
+    { ch:1, name:"Brahma Purana", verses:10000, summary:"Adi Purana — sabse pehla Puran. Srishti, tirthon aur Odisha ke Konark jaise sthanon ka varnan.",
+      parts:[
+        {t:"Adi Puran", d:"Ise sabse pehla Puran kaha jata hai — Brahma ji ne Marichi ko sunaya."},
+        {t:"Srishti ka varnan", d:"Srishti ki utpatti aur devtaon ka varnan."},
+        {t:"Tirtha", d:"Konark, Odisha ke tirthon ka mahatmya."}
+      ]},
+    { ch:2, name:"Padma Purana", verses:55000, summary:"Doosra sabse bada Puran. Vishnu bhakti, tirtha aur Puranon ka guna-vargikaran.",
+      parts:[
+        {t:"Padma ka arth", d:"Jab duniya sone ke kamal (padma) jaisi thi — isliye naam Padma."},
+        {t:"Vishnu bhakti", d:"Vishnu bhakti ka varnan."},
+        {t:"Tirtha", d:"Tirthon ka mahatmya."}
+      ]},
+    { ch:3, name:"Vishnu Purana", verses:23000, summary:"Sabse saaf-suthra rachna — pancha lakshana (paanch vishay) ka model. Parashar rishi ne sunaya.",
+      parts:[
+        {t:"Pancha lakshana", d:"Srishti, pralaya, vamsha, manvantar aur vamshanucharit — paanch vishay."},
+        {t:"Parashar rishi", d:"Parashar ne dharm ka varnan kiya."},
+        {t:"Vishnu sarvatra", d:"Har hisse mein Vishnu ka varnan."}
+      ]},
+    { ch:4, name:"Shiva Purana", verses:24000, summary:"Pramukh Shaiva Puran — 7 samhita, 12 Jyotirlinga.",
+      parts:[
+        {t:"7 samhita", d:"Shiva Puran saat samhitaon mein banta hai."},
+        {t:"12 Jyotirlinga", d:"Barah Jyotirlinga ki mahima."},
+        {t:"Shiva bhakti", d:"Shiv bhakti aur puja ka varnan."}
+      ]},
+    { ch:5, name:"Bhagavata Purana", verses:18000, summary:"Shrimad Bhagavatam — 12 skandh. Shri Krishna ki leela aur bhakti ka mukhya granth.",
+      parts:[
+        {t:"12 skandh", d:"Bhagavata 12 skandhon mein hai."},
+        {t:"Krishna ki leela", d:"Shri Krishna ke janm aur leelaon ka varnan."},
+        {t:"Bhakti", d:"Bhakti ka sabse mahatvapurn granth."},
+        {t:"Gayatri se shuru", d:"Iska aarambh Gayatri se hota hai."}
+      ]},
+    { ch:6, name:"Narada Purana", verses:25000, summary:"Narada ji ke naam par — bhakti, vrat aur tirtha.",
+      parts:[
+        {t:"Narada ki vani", d:"Narada ji ne dharm ka updesh diya."},
+        {t:"Vrat aur tirtha", d:"Vraton aur tirthon ka varnan."}
+      ]},
+    { ch:7, name:"Markandeya Purana", verses:9000, summary:"Ismein Devi Mahatmya (Durga Saptashati) hai — Maa Durga ki mahima.",
+      parts:[
+        {t:"Devi Mahatmya", d:"Durga Saptashati isi ka hissa hai."},
+        {t:"Pakshiyon ka samvad", d:"Dharma-adharma ka varnan pakshiyon ke samvad se."}
+      ]},
+    { ch:8, name:"Agni Purana", verses:15400, summary:"Sabse vishvakosh jaisa — riti-riwaj, murti-kala, aayurveda, kavya, vidhi.",
+      parts:[
+        {t:"Vishvakosh", d:"Yeh Puran lagbhag har vishay ko cover karta hai."},
+        {t:"Riti-riwaj", d:"Puja, murti-kala, aayurveda, kavya."}
+      ]},
+    { ch:9, name:"Bhavishya Purana", verses:14500, summary:"Bhavishya (aane wale samay) ke naam par — bhavishyavani ke roop mein likha gaya.",
+      parts:[
+        {t:"Bhavishya vachan", d:"Aane wale samay ka varnan."},
+        {t:"Surya ki mahima", d:"Brahma ne Manu ko Surya ki mahima sunayi."}
+      ]},
+    { ch:10, name:"Brahmavaivarta Purana", verses:18000, summary:"Radha-Krishna ki leela, Ganesh aur Prakriti Khanda.",
+      parts:[
+        {t:"Radha-Krishna", d:"Radha aur Krishna ki leela ka varnan."},
+        {t:"Prakriti Khanda", d:"Prakriti ka varnan."},
+        {t:"Ganesh", d:"Ganesh ji ki katha."}
+      ]},
+    { ch:11, name:"Linga Purana", verses:11000, summary:"Shiv linga, Shaiva srishti aur puja.",
+      parts:[
+        {t:"Linga", d:"Shiv linga ka mahatva."},
+        {t:"Shaiva srishti", d:"Shiva se srishti ka varnan."},
+        {t:"Puja", d:"Shiv puja ki vidhi."}
+      ]},
+    { ch:12, name:"Varaha Purana", verses:24000, summary:"Varaha avtar — Vishnu ne prithvi ko varah roop mein uthaya.",
+      parts:[
+        {t:"Varaha avtar", d:"Vishnu ka varah roop."},
+        {t:"Prithvi ka varnan", d:"Vishnu ne prithvi ko Varaha ki mahima sunayi."},
+        {t:"Vrat", d:"Vraton ka varnan."}
+      ]},
+    { ch:13, name:"Skanda Purana", verses:81100, summary:"Sabse bada Puran. Kartikeya (Skanda) aur tirthon ka vishal varnan.",
+      parts:[
+        {t:"Sabse bada", d:"81,100 shlok — sabse bada Puran."},
+        {t:"Kartikeya", d:"Skanda (Kartikeya) ki katha."},
+        {t:"Tirtha mahatmya", d:"Tirthon ka vishal varnan."}
+      ]},
+    { ch:14, name:"Vamana Purana", verses:10000, summary:"Vamana avtar aur Bali — Trivikrama ki mahima.",
+      parts:[
+        {t:"Vamana avtar", d:"Vishnu ka vamana roop."},
+        {t:"Bali", d:"Raja Bali ki katha."},
+        {t:"Trivikrama", d:"Trivikrama ki mahima."}
+      ]},
+    { ch:15, name:"Kurma Purana", verses:17000, summary:"Kurma avtar — kachhue ka roop. Ismein Ishvara Gita bhi hai.",
+      parts:[
+        {t:"Kurma avtar", d:"Vishnu ka kachhua roop."},
+        {t:"Ishvara Gita", d:"Ismein Ishvara Gita hai."},
+        {t:"Dharma", d:"Dharma, artha, kama, moksha ka varnan."}
+      ]},
+    { ch:16, name:"Matsya Purana", verses:14000, summary:"Matsya avtar — machhli ka roop. Jal-pralay aur Manu ki katha.",
+      parts:[
+        {t:"Matsya avtar", d:"Vishnu ka machhli roop."},
+        {t:"Jal-pralay", d:"Pralay se Manu ki raksha."},
+        {t:"Vastukala", d:"Vastukala aur murti-kala ka varnan."}
+      ]},
+    { ch:17, name:"Garuda Purana", verses:19000, summary:"Vishnu ne Garuda ko sunaya — mrityu ke baad ka varnan (Preta Khanda).",
+      parts:[
+        {t:"Vishnu-Garuda samvad", d:"Vishnu ne Garuda ko updesh diya."},
+        {t:"Preta Khanda", d:"Mrityu ke baad ki gati ka varnan."},
+        {t:"Garuda ka janm", d:"Garuda ke janm ki katha."}
+      ]},
+    { ch:18, name:"Brahmanda Purana", verses:12000, summary:"Brahmand (cosmic egg) ka varnan. Ismein Lalita Sahasranama hai.",
+      parts:[
+        {t:"Brahmand", d:"Brahmand aur kalpon ka varnan."},
+        {t:"Lalita Sahasranama", d:"Ismein Lalita Sahasranama hai."},
+        {t:"Kalpa", d:"Aane wale kalpon ka varnan."}
+      ]}
+  ],
+
+  upanishad: [
+    { ch:1, name:"Isha Upanishad", veda:"Shukla Yajurveda", verses:18, summary:"Sabse chhota par sabse gehra Upanishad. Iska pehla mantra kehta hai — is jagat ka har kona Ishwar se vyapt hai.",
+      parts:[
+        {t:"Ishwar sab mein vyapt", d:"Ishavasyam idam sarvam — jo bhi is jagat mein hai, sab Ishwar se vyapt hai."},
+        {t:"Bhog karo, aasakti mat rakho", d:"Bhog karo par kisi cheez se chipko mat."},
+        {t:"Andhkar se ujal", d:"Asato ma sadgamaya — andhkar se ujal ki taraf le chalo."}
+      ],
+      shlok:[{s:"ईशावास्यमिदं सर्वं यत्किञ्चित् जगत्यां जगत्।", m:"Isha Upanishad 1 — Ishwar sab mein vyapt hai.", h:"इस जगत में जो कुछ भी है, वह सब ईश्वर से व्याप्त है।"}]},
+    { ch:2, name:"Kena Upanishad", veda:"Samaveda", verses:35, summary:"Prashna — man, aankh aur kaan ko kaun chalata hai? Uttar — woh Brahman jo sab ke andar hai.",
+      parts:[
+        {t:"Prashna", d:"Keneshitam patati preshitam manah — man ko kaun chalata hai?"},
+        {t:"Brahman anirvachaniya", d:"Jo bol nahi sakte, jo soch nahi sakte — wahi Brahman hai."},
+        {t:"Uma ka updesh", d:"Devtaon ko Uma ne Brahman ka gyan diya."}
+      ],
+      shlok:[{s:"केन इषितं पतति प्रेषितं मनः।", m:"Kena Upanishad 1.1 — man ko kaun chalata hai?", h:"मन किसकी प्रेरणा से चलता है?"}]},
+    { ch:3, name:"Katha Upanishad", veda:"Krishna Yajurveda", verses:100, summary:"Nachiketa ki kahani — Yama (mrityu ke devta) se atma ka rahasya.",
+      parts:[
+        {t:"Nachiketa ka prashn", d:"Nachiketa Yama ke paas jaakar teen var maangta hai."},
+        {t:"Shreya aur Preya", d:"Shreya (hita-kari) aur Preya (priya) mein se shreya chuno."},
+        {t:"Om ka rahasya", d:"Om ko jaan lo — wahi lakshya hai."},
+        {t:"Atma ka varnan", d:"Atma ka koi roop nahi, woh nitya hai."}
+      ],
+      shlok:[{s:"श्रेयश्च प्रेयश्च मनुष्यमेतौ तौ सम्परीत्य विविनक्ति धीरः।", m:"Katha Upanishad 1.2.2 — shreya aur preya.", h:"श्रेय (हितकारी) और प्रेय (प्रिय) — बुद्धिमान दोनों को परखकर श्रेय को चुनता है।"}]},
+    { ch:4, name:"Prashna Upanishad", veda:"Atharvaveda", verses:67, summary:"Chhe shishya chhe prashn poochhte hain — srishti, pran, man aur atma ke baare mein.",
+      parts:[
+        {t:"6 prashn", d:"Pippalada rishi se chhe shishya sawaal poochhte hain."},
+        {t:"Prana", d:"Pran hi jeevan hai."},
+        {t:"Srishti", d:"Prajapati ne srishti banayi."},
+        {t:"Om", d:"Om ka dhyan."}
+      ]},
+    { ch:5, name:"Mundaka Upanishad", veda:"Atharvaveda", verses:64, summary:"Para vidya (atma ka gyan) aur Apara vidya (sansaar ka gyan). 'Satyameva jayate.'",
+      parts:[
+        {t:"Para aur Apara vidya", d:"Do tarah ki vidya — param aur aparam."},
+        {t:"Satyameva jayate", d:"Satya ki hi jeet hoti hai."},
+        {t:"Do pakshi", d:"Ek hi ped par do pakshi — ek khaata hai, doosra dekhta hai."}
+      ],
+      shlok:[{s:"सत्यमेव जयते नानृतं।", m:"Mundaka Upanishad 3.1.6 — satya ki jeet.", h:"सत्य की ही जीत होती है, असत्य की नहीं।"}]},
+    { ch:6, name:"Mandukya Upanishad", veda:"Atharvaveda", verses:12, summary:"Om ka rahasya aur char avastha — jagrit, swapna, sushupti aur turiya.",
+      parts:[
+        {t:"Om", d:"Om hi Brahman hai."},
+        {t:"Char avastha", d:"Jagrit, swapna, sushupti aur turiya."},
+        {t:"Turiya", d:"Chauthi avastha — moksha."}
+      ],
+      shlok:[{s:"ॐ इत्येतदक्षरमिदं सर्वं।", m:"Mandukya Upanishad 1 — Om hi sab kuch hai.", h:"ॐ — यह अक्षर ही सब कुछ है।"}]},
+    { ch:7, name:"Taittiriya Upanishad", veda:"Krishna Yajurveda", verses:165, summary:"Shiksha valli, Brahmananda valli, Bhrigu valli — 'Satyam jnanam anantam brahma'.",
+      parts:[
+        {t:"Shiksha valli", d:"Siksha aur anushasan ka varnan."},
+        {t:"Brahmananda valli", d:"Brahman ka anand."},
+        {t:"Bhrigu valli", d:"Bhrigu ki tapasya."}
+      ],
+      shlok:[{s:"सत्यं ज्ञानमनन्तं ब्रह्म।", m:"Taittiriya Upanishad 2.1.1 — Brahman ka swaroop.", h:"सत्य, ज्ञान और अनंत — यही ब्रह्म है।"}]},
+    { ch:8, name:"Aitareya Upanishad", veda:"Rigveda", verses:33, summary:"Srishti ki utpatti aur 'Prajnanam Brahma' — chetana hi Brahman hai.",
+      parts:[
+        {t:"Srishti", d:"Atman ne srishti banayi."},
+        {t:"Prajnanam Brahma", d:"Chetana hi Brahman hai."},
+        {t:"Atma ka swaroop", d:"Atma ka varnan."}
+      ],
+      shlok:[{s:"प्रज्ञानं ब्रह्म।", m:"Aitareya Upanishad 3.3 — mahavakya.", h:"प्रज्ञान (चेतना) ही ब्रह्म है।"}]},
+    { ch:9, name:"Chandogya Upanishad", veda:"Samaveda", verses:600, summary:"Sabse bada Upanishad. 'Tat tvam asi' — woh tum ho. Uddalaka aur Shvetaketu ki katha.",
+      parts:[
+        {t:"Tat tvam asi", d:"Woh (Brahman) tum ho."},
+        {t:"Uddalaka-Shvetaketu", d:"Pita aur putra ka samvad."},
+        {t:"Sat se sat", d:"Sat se hi sat utpann hota hai."}
+      ],
+      shlok:[{s:"तत् त्वम् असि।", m:"Chandogya Upanishad 6.8.7 — mahavakya.", h:"वह (ब्रह्म) तुम ही हो।"}]},
+    { ch:10, name:"Brihadaranyaka Upanishad", veda:"Shukla Yajurveda", verses:430, summary:"Sabse bada Upanishad. 'Aham Brahmasmi' — main Brahman hoon. Yajnavalkya-Maitreyi samvad.",
+      parts:[
+        {t:"Aham Brahmasmi", d:"Main Brahman hoon."},
+        {t:"Yajnavalkya-Maitreyi", d:"Pati-patni ka samvad."},
+        {t:"Antaryami", d:"Andar ka niyanta — wahi atma hai."}
+      ],
+      shlok:[{s:"अहं ब्रह्मास्मि।", m:"Brihadaranyaka Upanishad 1.4.10 — mahavakya.", h:"मैं ही ब्रह्म हूँ।"}]}
+  ],
+
+  upanishadList: ["Isha","Kena","Katha","Prashna","Mundaka","Mandukya","Taittiriya","Aitareya","Chandogya","Brihadaranyaka","Brahma","Kaivalya","Jabala","Shvetashvatara","Hamsa","Aruni","Garbha","Narayana","Paramahamsa","Amritabindu","Amritanada","Atharvashira","Atharvashikha","Maitrayani","Kaushitaki","Brihajjabala","Nrisimhatapini","Kalagnirudra","Maitreyi","Subala","Kshurika","Mantrika","Sarvasara","Niralamba","Shukarahasya","Vajrasuchi","Tejobindu","Nadabindu","Dhyanabindu","Brahmavidya","Yogatattva","Atmabodha","Naradaparivrajaka","Trishikhibrahmana","Sita","Yogachudamani","Nirvana","Mandalabrahmana","Dakshinamurti","Sharabha","Skanda","Mahanarayana","Advayataraka","Rama Rahasya","Rama Tapaniya","Vasudeva","Mudgala","Shandilya","Paingala","Bhikshuka","Maha","Sariraka","Yogashikha","Turiyatitavadhuta","Brihat Sannyasa","Paramahamsa Parivrajaka","Malika","Avyakta","Ekakshara","Annapurna","Surya","Akshi","Adhyatma","Kundika","Savitri","Atma","Pashupatabrahma","Parabrahma","Avadhuta","Tripuratapini","Devi","Tripura","Kathashruti","Bhavana","Rudrahridaya","Yoga-Kundalini","Bhasma","Rudraksha","Ganapati","Darshana","Tarasara","Mahavakya","Pancabrahma","Pranagnihotra","Gopala Tapani","Krishna","Yajnavalkya","Varaha","Shatyayaniya","Hayagriva","Dattatreya","Garuda","Kali-Santarana","Jabali","Saubhagyalakshmi","Sarasvati-rahasya","Bahvricha","Muktika"],
+
   downloads: [
-    { title:"Gayatri Mantra", desc:"Vedon ka saar", url:"#", ico:"\u{1F549}\uFE0F" },
-    { title:"Hanuman Chalisa", desc:"Sankat nivaran", url:"#", ico:"\u{1F64F}" },
-    { title:"Shiv Tandav Stotram", desc:"Mahadev ki stuti", url:"#", ico:"\u{1F531}" },
-    { title:"Gita Saar", desc:"Jeevan ka marg", url:"#", ico:"\u{1F4D6}" }
+    { title:"Gayatri Mantra", desc:"Vedon ka saar", url:"#", ico:"\u{1F549}\uFE0F", say:"Om bhur bhuvah svah, tat savitur varenyam, bhargo devasya dhimahi, dhiyo yo nah prachodayat." },
+    { title:"Hanuman Chalisa", desc:"Sankat nivaran", url:"#", ico:"\u{1F64F}", say:"Shri guru charan saroj raj, nij manu mukuru sudhari. Baranau raghuvar bimal jasu, jo dayaku phal chari." },
+    { title:"Shiv Tandav Stotram", desc:"Mahadev ki stuti", url:"#", ico:"\u{1F531}", say:"Om Namah Shivaya, Om Namah Shivaya. Jai Mahadev." },
+    { title:"Gita Saar", desc:"Jeevan ka marg", url:"#", ico:"\u{1F4D6}", say:"Karmanye vadhikaraste ma phaleshu kadachana. Ma karmaphalahetur bhur, ma te sango stvakarmani." }
   ]
 };
 
@@ -373,13 +858,17 @@ window.CONFIG = { MODE:"public", PASSWORD:"sanatan123", AI_URL:"https://text.pol
       <a href="#about">Sanatan</a>
       <a href="#skills">Mantra</a>
       <a href="#gallery">Gallery</a>
-      <a href="#shlok">Shlok</a>
+      <a href="#gita">Gita</a>
       <a href="#japa">Japa</a>
       <a href="#hobbies">Tyohar</a>
       <a href="#contact">Contact</a>
       <span class="drop">
         <button id="moreBtn">More ▾</button>
         <span class="drop-menu" id="moreMenu">
+          <a href="#shlok">Aaj ka Shlok</a>
+          <a href="#rigveda">Rigveda</a>
+          <a href="#purana">18 Puran</a>
+          <a href="#upanishad">Upanishad</a>
           <a href="#thoughts">Vichar</a>
           <a href="#journey">Yug</a>
           <a href="#team">Trimurti</a>
@@ -444,6 +933,7 @@ window.CONFIG = { MODE:"public", PASSWORD:"sanatan123", AI_URL:"https://text.pol
     <div class="shlok-skt" id="shlokSkt"></div>
     <div class="shlok-m" id="shlokMean"></div>
     <div class="shlok-by" id="shlokBy"></div>
+    <button class="say-btn" id="shlokSay" style="margin-top:14px">&#128266; Suno</button>
   </div>
 </div></section>
 
@@ -452,6 +942,32 @@ window.CONFIG = { MODE:"public", PASSWORD:"sanatan123", AI_URL:"https://text.pol
 <section id="about"><div class="wrap reveal">
   <div class="sec-head"><h2>Sanatan Dharma</h2><p>Sanatan ka parichay</p></div>
   <p id="aboutText" style="color:var(--text-dim);max-width:780px;font-size:1.05rem"></p>
+</div></section>
+
+<!-- BHAGAVAD GITA -->
+<section id="gita"><div class="wrap reveal">
+  <div class="sec-head"><h2>Bhagavad Gita</h2><p>18 adhyay — part by part samjho</p></div>
+  <div class="gita-list" id="gitaWrap"></div>
+</div></section>
+
+<!-- RIGVEDA -->
+<section id="rigveda"><div class="wrap reveal">
+  <div class="sec-head"><h2>Rigveda</h2><p>10 mandal — part by part samjho</p></div>
+  <div class="gita-list" id="rigWrap"></div>
+</div></section>
+
+<!-- PURAN -->
+<section id="purana"><div class="wrap reveal">
+  <div class="sec-head"><h2>18 Puran</h2><p>Ashtadash Mahapuran — part by part samjho</p></div>
+  <div class="gita-list" id="purWrap"></div>
+</div></section>
+
+<!-- UPANISHAD -->
+<section id="upanishad"><div class="wrap reveal">
+  <div class="sec-head"><h2>Upanishad</h2><p>10 mukhya Upanishad — part by part</p></div>
+  <div class="gita-list" id="upWrap"></div>
+  <h3 style="margin:26px 0 10px;font-size:1.05rem">108 Upanishad ki poori list</h3>
+  <div id="upListWrap" style="display:flex;flex-wrap:wrap;gap:6px"></div>
 </div></section>
 
 <!-- SKILLS -->
@@ -639,7 +1155,42 @@ $("#statsWrap").innerHTML = DATA.stats.map(s =>
 
 // skills
 $("#skillsWrap").innerHTML = DATA.skills.map(x =>
-  `<div class="card"><div class="ico">${x.ico||"💡"}</div><h4>${esc(x.name)}</h4><p>${esc(x.desc)}</p></div>`).join("");
+  `<div class="card"><div class="ico">${x.ico||"💡"}</div><h4>${esc(x.name)}</h4><p>${esc(x.desc)}</p>${x.say?`<button class="say-btn" data-say="${esc(x.say)}">&#128266; Suno</button>`:""}</div>`).join("");
+
+// gita
+$("#gitaWrap").innerHTML = (DATA.gita||[]).map(g =>
+  `<details class="gita-ch"><summary><span class="gch">Adhyay ${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${g.verses} shlok</span></summary>
+   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
+   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
+   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div><button class="say-btn" data-say="${esc(x.s)} ${esc(x.h||x.m)}">&#128266; Suno</button></div>`).join("")}
+   </div></details>`).join("");
+
+// rigveda
+$("#rigWrap").innerHTML = (DATA.rigveda||[]).map(g =>
+  `<details class="gita-ch"><summary><span class="gch">Mandal ${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${g.suktas} sukt · ${g.verses} mantra</span></summary>
+   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
+   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
+   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div><button class="say-btn" data-say="${esc(x.s)} ${esc(x.h||x.m)}">&#128266; Suno</button></div>`).join("")}
+   </div></details>`).join("");
+
+// puran
+$("#purWrap").innerHTML = (DATA.purana||[]).map(g =>
+  `<details class="gita-ch"><summary><span class="gch">${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${g.verses} shlok</span></summary>
+   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
+   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
+   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div><button class="say-btn" data-say="${esc(x.s)} ${esc(x.h||x.m)}">&#128266; Suno</button></div>`).join("")}
+   </div></details>`).join("");
+
+// upanishad
+$("#upWrap").innerHTML = (DATA.upanishad||[]).map(g =>
+  `<details class="gita-ch"><summary><span class="gch">${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${esc(g.veda||"")}</span></summary>
+   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
+   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
+   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div><button class="say-btn" data-say="${esc(x.s)} ${esc(x.h||x.m)}">&#128266; Suno</button></div>`).join("")}
+   </div></details>`).join("");
+
+$("#upListWrap").innerHTML = (DATA.upanishadList||[]).map((n,i)=>
+  `<span style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:4px 10px;font-size:.8rem">${i+1}. ${esc(n)}</span>`).join("");
 
 // gallery + filters
 const cats = ["All", ...new Set(DATA.gallery.map(g => g.cat).filter(Boolean))];
@@ -690,7 +1241,7 @@ $("#faqWrap").innerHTML = DATA.faqs.map(f =>
 
 // downloads
 $("#dlWrap").innerHTML = DATA.downloads.map(d =>
-  `<div class="dl"><span class="ic">${d.ico||"📄"}</span><span><h4>${esc(d.title)}</h4><span>${esc(d.desc)}</span></span></div>`).join("");
+  `<div class="dl"><span class="ic">${d.ico||"📄"}</span><span><h4>${esc(d.title)}</h4><span>${esc(d.desc)}</span>${d.say?`<button class="say-btn" data-say="${esc(d.say)}">&#128266; Suno</button>`:""}</span></div>`).join("");
 
 /* ================================================================
    FEATURES
@@ -1291,6 +1842,7 @@ document.querySelectorAll('.paste-btn').forEach(function(btn){
   var i=(d.getFullYear()+d.getMonth()*31+d.getDate())%SH.length, x=SH[i];
   var a=document.getElementById("shlokSkt"), b=document.getElementById("shlokMean"), c=document.getElementById("shlokBy");
   if(a) a.textContent=x.s; if(b) b.textContent=x.m; if(c) c.textContent="\u2014 "+x.b;
+  var sb=document.getElementById("shlokSay"); if(sb) sb.setAttribute("data-say", x.s+" "+x.m);
 })();
 
 (function(){
@@ -1309,6 +1861,42 @@ document.querySelectorAll('.paste-btn').forEach(function(btn){
   var r=document.getElementById("japaReset");
   if(r) r.addEventListener("click", function(){ n=0; localStorage.setItem(KEY,0); show(); if(msg) msg.textContent="\u0950 Om Namah Shivaya"; });
 })();
+</script>
+
+
+<style>
+.say-btn{margin-top:10px;background:var(--accent,#7c5cff);color:#fff;border:none;border-radius:10px;padding:8px 14px;cursor:pointer;font-weight:600;font-size:.85rem}
+.say-btn:active{transform:scale(.96)}
+.gita-list{display:flex;flex-direction:column;gap:12px}
+.gita-ch{background:var(--card);border:1px solid var(--border);border-radius:14px}
+.gita-ch summary{cursor:pointer;padding:14px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;list-style:none}
+.gita-ch summary::-webkit-details-marker{display:none}
+.gch{background:var(--accent,#7c5cff);color:#fff;border-radius:8px;padding:2px 8px;font-size:.76rem;font-weight:700}
+.gv{color:var(--text-dim);font-size:.78rem;margin-left:auto}
+.gita-body{padding:0 16px 16px;border-top:1px solid var(--border)}
+.gsum{color:var(--text-dim);margin:12px 0;line-height:1.6}
+.gpart{margin:12px 0}
+.gpart h5{font-size:.95rem;color:var(--accent,#7c5cff);margin-bottom:4px}
+.gpart p{color:var(--text-dim);line-height:1.6;font-size:.94rem}
+.gshlok{background:var(--bg-soft,#10142c);border-left:3px solid var(--accent,#7c5cff);border-radius:8px;padding:10px 12px;margin-top:12px}
+.gshlok .skt{font-size:1.05rem;line-height:1.9}
+.gshlok .hi{font-size:1.02rem;line-height:1.7;margin-top:6px}
+.gshlok .mean{color:var(--text-dim);font-size:.9rem;margin-top:4px}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var b = e.target.closest && e.target.closest("[data-say]");
+  if(!b) return;
+  var t = b.getAttribute("data-say");
+  if(!t) return;
+  try{
+    if(!window.speechSynthesis){ alert("Is browser mein voice nahi hai."); return; }
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(t);
+    u.lang = "hi-IN"; u.rate = 0.9;
+    speechSynthesis.speak(u);
+  }catch(err){}
+});
 </script>
 
 </body>
