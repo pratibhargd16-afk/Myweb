@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>आज की जानकारी और समाचार | सनातन धर्म</title>
+<meta name="description" content="रोज़ नई सनातन जानकारी, आज का सुविचार और सनातन धर्म की ताज़ा खबरें।" />
+<style>
+:root{ --bg:#120a06; --bg-soft:#1c100a; --card:#24160e; --text:#f7ebd6; --text-dim:#c9b295;
+  --accent:#ff9933; --accent-2:#ffd166; --border:#3a2415; --radius:18px; --maxw:1160px; }
+body.light{ --bg:#fdf6e3; --bg-soft:#fffaf0; --card:#fffaf0; --text:#2a1a0e; --text-dim:#6b4f33; --border:#e8d6b8; --accent:#c2410c; --accent-2:#a16207; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(18,10,6,.92);border-bottom:1px solid var(--border);backdrop-filter:blur(8px)}
+body.light header{background:rgba(253,246,227,.94)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem}
+.logo span{color:var(--accent)}
+.nav a.nl{font-size:.9rem;color:var(--text-dim);padding:6px 10px;border-radius:999px}
+.nav a.nl:hover,.nav a.nl.act{color:var(--text);background:var(--card)}
+.sec-head{text-align:center;margin:26px 0 18px}
+.sec-head h2{font-size:1.5rem}
+.sec-head p{color:var(--text-dim);font-size:.9rem}
+.gita-ch{background:var(--card);border:1px solid var(--border);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.gita-ch summary{cursor:pointer;padding:12px 14px;display:flex;align-items:center;gap:8px;font-weight:700;list-style:none}
+.gita-ch summary::-webkit-details-marker{display:none}
+.gch{background:var(--accent);color:#1a0f05;border-radius:8px;padding:2px 8px;font-size:.75rem;font-weight:800}
+.gv{margin-left:auto;color:var(--text-dim);font-size:.78rem}
+.gita-body{padding:10px 16px 16px}
+.hc-v{margin:8px 0}
+.pdf-part{background:var(--accent);color:#1a0f05;border:none;border-radius:8px;padding:2px 8px;font-size:.72rem;font-weight:800;cursor:pointer}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.st-txt{font-size:1.05rem;line-height:1.8;margin-bottom:8px}
+.btn{background:var(--accent);color:#1a0f05;border:none;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;font-size:.85rem}
+.btn.ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
+footer{margin-top:40px;padding:20px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-dim);font-size:.85rem}
+@media print{header,footer,.btn,.pdf-part{display:none !important}}
+</style>
+
+<style>
+.news-item{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.news-item b{font-size:.95rem;line-height:1.6}
+.news-item span{display:block;color:var(--text-dim);font-size:.75rem;margin-top:4px}
+.loading{color:var(--text-dim);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="index.html">🕉️ सनातन<span>.</span></a>
+  <a class="nl" href="index.html">होम</a>
+  <a class="nl" href="granth.html">ग्रंथ</a>
+  <a class="nl" href="stotra.html">स्तोत्र</a>
+  <a class="nl" href="shantikunj.html">शांतिकुंज</a>
+  <a class="nl act" href="news.html">आज की जानकारी</a>
+</div></header>
+<div class="wrap">
+  <div class="sec-head"><h2>आज की जानकारी</h2><p id="todayLine"></p></div>
+
+  <div class="card">
+    <h3 style="font-size:1rem;color:var(--accent);margin-bottom:6px">&#128161; आज का सुविचार</h3>
+    <div class="st-txt" id="dayThought"></div>
+  </div>
+
+  <div class="card">
+    <h3 style="font-size:1rem;color:var(--accent);margin-bottom:6px">&#128214; आज की सनातन जानकारी</h3>
+    <div class="st-txt" id="dayFact"></div>
+  </div>
+
+  <div class="sec-head" style="margin-top:30px"><h2>सनातन समाचार</h2><p>ताज़ा खबरें — इंटरनेट से</p></div>
+  <div id="newsList" class="loading">समाचार लोड हो रहे हैं...</div>
+
+  <div class="sec-head" style="margin-top:30px"><h2>शांतिकुंज से</h2><p>अखिल विश्व गायत्री परिवार</p></div>
+  <div id="skList" class="loading">लोड हो रहा है...</div>
+
+  <div style="text-align:center;margin:18px 0">
+    <a class="btn ghost" href="https://www.awgp.org/" target="_blank" rel="noopener">🌐 awgp.org खोलो</a>
+  </div>
+</div>
+<footer>© <span id="year"></span> सनातन धर्म 🕉️ — Created by <b style="color:var(--accent)">Ashish</b></footer>
+<script>
+var FACTS = ["गायत्री मंत्र ऋग्वेद (मंडल 3, सूक्त 62, मंत्र 10) में है।", "वेद चार हैं — ऋग्वेद, यजुर्वेद, सामवेद और अथर्ववेद।", "ऋग्वेद में 10 मंडल, 1,028 सूक्त और 10,552 मंत्र हैं।", "श्रीमद्भगवद्गीता में 18 अध्याय और 700 श्लोक हैं।", "गीता महाभारत के भीष्म पर्व का हिस्सा है।", "गीता का उपदेश भगवान श्रीकृष्ण ने अर्जुन को कुरुक्षेत्र में दिया।", "108 उपनिषद हैं, जिनमें 10 प्रमुख माने जाते हैं।", "'सत्यमेव जयते' मुंडक उपनिषद से लिया गया है।", "18 महापुराण हैं — ब्रह्म, पद्म, विष्णु, शिव, भागवत आदि।", "'ॐ' को प्रणव कहते हैं — यह सब मंत्रों का बीज है।", "महामृत्युंजय मंत्र ऋग्वेद (7.59.12) में है।", "हनुमान चालीसा के रचयिता गोस्वामी तुलसीदास हैं।", "रामायण के रचयिता महर्षि वाल्मीकि हैं।", "महाभारत के रचयिता वेदव्यास जी हैं।", "शांतिकुंज हरिद्वार अखिल विश्व गायत्री परिवार का केंद्र है।", "शांतिकुंज में 1926 से अखंड दीप जल रहा है।", "'अखण्ड ज्योति' पत्रिका वर्ष 1938 से प्रकाशित हो रही है।", "देव संस्कृति विश्वविद्यालय (हरिद्वार) की स्थापना 2002 में हुई।", "गायत्री तपोभूमि मथुरा में है — स्थापना 1953।", "शिव के 12 ज्योतिर्लिंग हैं।", "चार धाम — बद्रीनाथ, केदारनाथ, जगन्नाथ पुरी, रामेश्वरम।", "सनातन धर्म को 'सनातन' कहा जाता है क्योंकि यह अनादि और अनंत है।", "वेदों को 'श्रुति' कहा जाता है — सुना हुआ ज्ञान।", "पुराणों और महाकाव्यों को 'स्मृति' कहा जाता है।", "हरिद्वार का अर्थ है — हरि का द्वार।", "कुंभ मेला 12 वर्ष में लगता है — प्रयागराज, हरिद्वार, उज्जैन, नासिक में।", "जाप माला में 108 मोतियों का होना शुभ माना जाता है।", "'वसुधैव कुटुम्बकम्' महा उपनिषद से है।", "'अहिंसा परमो धर्मः' महाभारत से है।"];
+var THOUGHTS = ["🕉️ ॐ नमः शिवाय — हर हर महादेव", "🚩 जय श्री राम — रघुपति राघव राजा राम", "🙏 ॐ भूर्भुवः स्वः — गायत्री मंत्र की शक्ति अपार है", "🌸 सर्वे भवन्तु सुखिनः, सर्वे सन्तु निरामयाः", "🕉️ ॐ नमो भगवते वासुदेवाय", "🚩 हनुमान जी की कृपा सदा बनी रहे", "🌺 माता रानी की जय — जय माता दी", "🔥 तपस्या में ही सच्चा सुख है", "📖 गीता का एक वचन — कर्म किए जा, फल की चिंता मत कर", "🕉️ ॐ गं गणपतये नमः — विघ्नहर्ता सदा साथ हैं", "🌞 सूर्य को अर्घ्य दो — ऊर्जा अपने आप मिलेगी", "🙏 शिव ही सत्य हैं — ॐ तत् सत्", "🚩 श्री कृष्ण गोविंद हरे मुरारी", "🪔 दीप जलाओ, अंधकार भागेगा", "🌿 सत्य ही सनातन है", "🕉️ ॐ आनन्दमयी — आनंद का स्रोत भीतर है", "🙏 जो हुआ अच्छा हुआ, जो होगा वो भी अच्छा ही होगा", "🚩 जय श्री कृष्ण — माखन चोर, मन का मोहन", "🌺 गायत्री माता की जय", "🔥 धर्म की रक्षा, रक्षा करेगी तुम्हें", "🕉️ ॐ शान्तिः शान्तिः शान्तिः", "🙏 मन से जपो — ॐ नमः शिवाय", "🚩 श्री राम जय राम जय जय राम", "🌞 उठो, जागो, और लक्ष्य तक पहुँचो", "📖 गीता पढ़ो, जीवन सुधारो", "🕉️ ॐ सर्वमंगल मांगल्ये", "🌸 माता के आशीर्वाद से हर काम बनता है", "🙏 भोलेनाथ की कृपा सदा बनी रहे", "🚩 जय बजरंगबली — संकट कट जाएगा", "🌿 जितना सहज, उतना ही शुभ", "🕉️ ॐ त्र्यम्बकं यजामहे — महामृत्युंजय मंत्र", "🙏 नाम जपो — मन शांत होगा", "🚩 श्री गणेशाय नमः — शुभ कार्य की शुरुआत", "🌺 तुलसी के पौधे को जल दो — घर में सुख बढ़ेगा", "🔥 यज्ञ की अग्नि — शुद्धि की शक्ति", "🕉️ ॐ धन्वन्तरये नमः — आरोग्य की प्रार्थना", "🙏 माता-पिता की सेवा ही सबसे बड़ा धर्म है", "🚩 हर घर में गीता, हर मन में राम", "🌞 प्रातःकाल का सूर्य नमस्कार", "📖 ज्ञान से बड़ा कोई धन नहीं", "🕉️ ॐ ऐं ह्रीं क्लीं — शक्ति का स्वरूप", "🌸 देवी की आराधना — शक्ति का संचार", "🙏 क्रोध को जीतो — यही सच्ची वीरता है", "🚩 श्री हनुमते नमः", "🌿 प्रकृति की रक्षा — धर्म की रक्षा", "🕉️ ॐ नमो नारायणाय", "🙏 आज का दिन शुभ हो, आने वाला कल और शुभ हो", "🚩 जय माता दी — ज्योतिर्मय जीवन", "🌺 कमल के फूल सा शुद्ध मन रखो", "🔥 शिव का तांडव — सृष्टि का नृत्य", "🕉️ ॐ नमः शिवाय — मन की शांति", "🙏 जप, तप, दान — तीनों से जीवन सुधरता है", "🚩 राम नाम का सहारा है", "🌞 सूर्य नमस्कार — शरीर और मन दोनों स्वस्थ", "📖 गीता का संदेश — स्वधर्म में स्थित रहो", "🕉️ ॐ गायत्री — वेदमाता की जय", "🌸 लक्ष्मी जी की कृपा — समृद्धि का आशीर्वाद", "🙏 संतोष ही सबसे बड़ा सुख है", "🚩 श्री कृष्ण की बांसुरी — प्रेम का संदेश", "🌿 शांति का मार्ग — सत्य और अहिंसा", "🕉️ ॐ सह नाववतु — साथ चलो, साथ बढ़ो", "🙏 मौन में शक्ति है", "🚩 जय श्री गणेश — बुद्धि और समृद्धि", "🌺 भक्ति में ही मुक्ति है", "🔥 अग्नि देव की पूजा — ऊर्जा का स्रोत", "🕉️ ॐ पूर्णमदः पूर्णमिदं", "🙏 जो बीत गया सो बीत गया — आज पर ध्यान दो", "🚩 श्री विष्णु सहस्रनाम — नामों का सागर", "🌞 उदय होता सूर्य — नई उम्मीद", "📖 उपनिषद का सार — तत्त्वमसि", "🕉️ ॐ शं नो मित्रः शं वरुणः", "🌸 देवी भक्ति — करुणा की मूर्ति", "🙏 सेवा ही सच्ची पूजा है", "🚩 हनुमान चालीसा — संकट की काट", "🌿 वृक्ष लगाओ — पुण्य कमाओ", "🕉️ ॐ नमो भगवते वासुदेवाय — शरणागति", "🙏 सच बोलो, धर्म निभाओ", "🚩 श्री राधे कृष्ण — प्रेम का स्वरूप", "🌺 माँ दुर्गा की शक्ति अपरंपार", "🔥 ध्यान में ही ईश्वर मिलते हैं", "🕉️ ॐ भूर्भुवः स्वः — तीनों लोकों का तेज", "🙏 जो दिया है उसका आभार मानो", "🚩 शिव पार्वती की जय", "🌞 संध्या वंदन — दिन का समापन", "📖 वेदों का ज्ञान — अमूल्य धरोहर", "🕉️ ॐ नमो भगवते रुद्राय", "🌸 सरस्वती वंदना — ज्ञान की देवी", "🙏 कर्म ही पूजा है", "🚩 श्री कृष्ण गोविंद — मुरली मनोहर", "🌿 प्राणायाम करो — प्राण शुद्ध होंगे", "🕉️ ॐ हं हनुमते रुद्रात्मकाय हुं फट्", "🙏 जय श्री राम — राम राज्य की कल्पना", "🚩 माँ शारदे — कलम उठाओ, ज्ञान बढ़ाओ", "🌺 सदाचार ही सबसे बड़ा धर्म है", "🔥 सत्यमेव जयते", "🕉️ ॐ श्री गुरुभ्यो नमः", "🙏 जहाँ धर्म वहाँ विजय", "🚩 जय जय श्री राधे", "🌞 गायत्री जप से तेज बढ़ता है", "📖 श्लोक पढ़ो, मन को शांति मिलेगी", "🕉️ ॐ वक्रतुण्डाय हुम — गणपति वंदना", "🌸 सभी धर्मों का सार — प्रेम और करुणा", "🙏 धन्यवाद भगवान, हर पल के लिए", "🚩 जय श्री कृष्ण — गीता का उपदेश"];
+
+var d = new Date();
+document.getElementById("year").textContent = d.getFullYear();
+document.getElementById("todayLine").textContent = "आज — " + d.toLocaleDateString("hi-IN", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
+if(localStorage.getItem("theme")==="light") document.body.classList.add("light");
+
+var seed = d.getFullYear()*10000 + (d.getMonth()+1)*100 + d.getDate();
+document.getElementById("dayFact").textContent = FACTS[seed % FACTS.length];
+document.getElementById("dayThought").textContent = THOUGHTS[seed % THOUGHTS.length];
+
+function proxy(u){ return "https://api.allorigins.win/raw?url=" + encodeURIComponent(u); }
+
+function loadFeed(url, el, fallbackLink){
+  var box = document.getElementById(el);
+  fetch(proxy(url)).then(function(r){ return r.text(); }).then(function(txt){
+    var doc = new DOMParser().parseFromString(txt, "text/xml");
+    var items = [].slice.call(doc.querySelectorAll("item")).slice(0, 10);
+    if(!items.length) throw new Error("no items");
+    box.className = "";
+    box.innerHTML = items.map(function(it){
+      var title = (it.querySelector("title")||{}).textContent || "";
+      var link = (it.querySelector("link")||{}).textContent || "#";
+      var date = (it.querySelector("pubDate")||{}).textContent || "";
+      return '<a class="news-item" href="'+link+'" target="_blank" rel="noopener"><b>'+title.replace(/</g,"&lt;")+'</b><span>'+date+'</span></a>';
+    }).join("");
+  }).catch(function(){
+    box.className = "";
+    box.innerHTML = '<p style="color:var(--text-dim);font-size:.9rem">समाचार अभी लोड नहीं हो सके। '+
+      '<a href="'+fallbackLink+'" target="_blank" rel="noopener" style="color:var(--accent)">यहाँ देखें →</a></p>';
+  });
+}
+
+loadFeed("https://news.google.com/rss/search?q=%E0%A4%B8%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A4%A8+%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE&hl=hi&gl=IN&ceid=IN:hi", "newsList",
+         "https://news.google.com/search?q=%E0%A4%B8%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A4%A8%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE&hl=hi");
+
+loadFeed("https://news.google.com/rss/search?q=%E0%A4%B6%E0%A4%BE%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%9C+%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0&hl=hi&gl=IN&ceid=IN:hi", "skList",
+         "https://www.awgp.org/");
+</script>
+</body>
+</html>
