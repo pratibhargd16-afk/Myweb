@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pratibhargd16-afk.github.io/Myweb/sitemap.xml
