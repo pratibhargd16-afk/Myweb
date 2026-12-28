@@ -353,6 +353,20 @@ section.granth-hide{display:none !important}
 
 
 
+
+<style>
+.bk-btn,.sh-btn{background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:.85rem;padding:0 4px;vertical-align:middle}
+.bk-btn:active,.sh-btn:active{transform:scale(.9)}
+#bkBtn{position:fixed;right:14px;bottom:150px;z-index:930;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:8px 14px;font-size:.8rem;cursor:pointer}
+.bk-box{position:fixed;inset:0;z-index:970;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.8);padding:16px}
+.bk-box.open{display:flex}
+.bk-in{position:relative;background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px;max-width:640px;width:100%;max-height:80vh;overflow:auto}
+.bk-in b{color:var(--accent);font-size:1.05rem}
+.bk-item{border-top:1px solid var(--border);padding:10px 0;font-size:.9rem;line-height:1.7;white-space:pre-wrap}
+#bkClose{position:absolute;top:8px;right:12px;background:none;border:none;color:var(--text-dim);font-size:20px;cursor:pointer}
+#micBtn{background:none;border:none;color:var(--accent);font-size:1.1rem;cursor:pointer;padding:6px 10px}
+@media print{#bkBtn,.bk-box{display:none !important}}
+</style>
 </head>
 <body>
 
@@ -362,6 +376,7 @@ section.granth-hide{display:none !important}
 
 <div class="search-overlay" id="searchOverlay">
   <div class="search-box">
+    <button id="micBtn" title="बोलकर खोजो">&#127908;</button>
     <input type="text" id="searchInput" placeholder="Website mein kuch dhoondo... (Esc se band)" />
     <div class="search-results" id="searchResults"></div>
   </div>
@@ -391,7 +406,7 @@ section.granth-hide{display:none !important}
       <a href="#about">सनातन</a>
       <a href="#skills">मंत्र</a>
       <a href="#gallery">गैलरी</a>
-      <a href="#gita">गीता</a>
+      <a href="granth.html">ग्रंथ</a>
       <a href="#japa">जाप</a>
       <a href="#hobbies">त्योहार</a>
       <a href="#contact">संपर्क</a>
@@ -399,16 +414,19 @@ section.granth-hide{display:none !important}
         <button id="moreBtn">अधिक ▾</button>
         <span class="drop-menu" id="moreMenu">
           <a href="#shlok">आज का श्लोक</a>
-          <a href="#rigveda">ऋग्वेद</a>
-          <a href="#purana">18 पुराण</a>
-          <a href="#upanishad">उपनिषद</a>
+          <a href="granth.html">गीता · ऋग्वेद · पुराण · उपनिषद</a>
+          
+          
           <a href="#thoughts">विचार</a>
           <a href="#journey">युग</a>
           <a href="#team">त्रिदेव</a>
           <a href="#favourites">प्रसाद</a>
           <a href="#quotes">गीता वचन</a>
           <a href="#faq">FAQ</a>
-          <a href="#downloads">स्तोत्र</a>
+          <a href="stotra.html">स्तोत्र</a>
+          <a href="stotra.html">स्तोत्र</a>
+          <a href="news.html">आज की जानकारी</a>
+          <a href="shantikunj.html">शांतिकुंज</a>
           <a href="#guestbook">गेस्टबुक</a>
         </span>
       </span>
@@ -490,53 +508,6 @@ section.granth-hide{display:none !important}
   <p id="aboutText" style="color:var(--text-dim);max-width:780px;font-size:1.05rem"></p>
 </div></section>
 
-<!-- BHAGAVAD GITA -->
-<div class="wrap reveal"><div class="gt-wrap" id="granthTabs">
-  <button class="gt-btn" data-gt="gita">&#128214; गीता</button>
-  <button class="gt-btn" data-gt="rigveda">&#128220; ऋग्वेद</button>
-  <button class="gt-btn" data-gt="purana">&#128218; पुराण</button>
-  <button class="gt-btn" data-gt="upanishad">&#128330; उपनिषद</button>
-</div>
-<div style="text-align:center;margin:-10px 0 20px"><button class="btn btn-ghost" id="randBtn" style="font-size:.85rem">&#127922; कोई भी श्लोक देखो</button></div></div>
-<section id="gita"><div class="wrap reveal">
-  <div class="sec-head"><h2>भगवद गीता</h2><p>18 अध्याय — भाग दर भाग समझें</p></div>
-  <div style="margin-bottom:14px"><button class="btn btn-ghost pdf-sec" data-sec="gita">&#128196; PDF download</button></div>
-  <div class="gita-list" id="gitaWrap"></div>
-  <h3 style="margin:26px 0 10px;font-size:1.05rem">पूरे 700 श्लोक (अध्याय 1–18)</h3>
-  <div class="gita-list" id="gitaFullWrap"></div>
-</div></section>
-
-<!-- RIGVEDA -->
-<section id="rigveda"><div class="wrap reveal">
-  <div class="sec-head"><h2>ऋग्वेद</h2><p>10 मंडल — भाग दर भाग समझें</p></div>
-  <div style="margin-bottom:14px"><button class="btn btn-ghost pdf-sec" data-sec="rigveda">&#128196; PDF download</button></div>
-  <div class="gita-list" id="rigWrap"></div>
-  <h3 style="margin:26px 0 10px;font-size:1.05rem">पूरे 10,552 मंत्र (10 मंडल)</h3>
-  <div class="gita-list" id="rvFullWrap"></div>
-</div></section>
-
-<!-- PURAN -->
-<section id="purana"><div class="wrap reveal">
-  <div class="sec-head"><h2>18 पुराण</h2><p>अठारह महापुराण — भाग दर भाग समझें</p></div>
-  <div style="margin-bottom:14px"><button class="btn btn-ghost pdf-sec" data-sec="purana">&#128196; PDF download</button></div>
-  <div class="gita-list" id="purWrap"></div>
-  <h3 style="margin:26px 0 10px;font-size:1.05rem">पुराणों का पूरा पाठ</h3>
-  <div style="margin-bottom:14px"><button class="btn btn-primary" id="purLoadBtn">&#128214; पूरा पाठ खोलो (भारी है — 1-2 सेकंड लगेगा)</button></div>
-  <div class="gita-list" id="purFullWrap"></div>
-</div></section>
-
-<!-- UPANISHAD -->
-<section id="upanishad"><div class="wrap reveal">
-  <div class="sec-head"><h2>उपनिषद</h2><p>10 मुख्य उपनिषद — भाग दर भाग</p></div>
-  <div style="margin-bottom:14px"><button class="btn btn-ghost pdf-sec" data-sec="upanishad">&#128196; PDF download</button></div>
-  <div class="gita-list" id="upWrap"></div>
-  <h3 style="margin:26px 0 10px;font-size:1.05rem">108 उपनिषदों की पूरी सूची</h3>
-  <div id="upListWrap" style="display:flex;flex-wrap:wrap;gap:6px"></div>
-  <h3 style="margin:26px 0 10px;font-size:1.05rem">108 उपनिषद — पूरा पाठ</h3>
-  <div class="gita-list" id="upFullWrap"></div>
-</div></section>
-
-<!-- SKILLS -->
 <section id="skills"><div class="wrap reveal">
   <div class="sec-head"><h2>मंत्र और श्लोक</h2><p>रोज़ पढ़ने वाले मंत्र</p></div>
   <div class="cards" id="skillsWrap"></div>
@@ -617,10 +588,8 @@ section.granth-hide{display:none !important}
 <section id="downloads"><div class="wrap reveal">
   <div class="sec-head"><h2>स्तोत्र संग्रह</h2><p>रोज़ पढ़ने वाले स्तोत्र</p></div>
   <div class="downloads" id="dlWrap"></div>
-  <h3 style="margin:26px 0 10px;font-size:1.05rem">&#128220; श्री हनुमान चालीसा — पूरा पाठ</h3>
-  <details class="gita-ch"><summary><span class="gch">&#128220;</span><b>श्री हनुमान चालीसा</b><span class="gv">43 छंद</span><button class="pdf-part" title="इसका PDF">&#128196; PDF</button></summary>
-    <div class="gita-body" style="line-height:2;font-size:1.05rem"><div class="hc-v">श्री गुरु चरन सरोज रज,निज मनु मुकुर सुधारि।<br>बरनउं रघुबर विमल जसु,जो दायकु फल चारि॥</div><div class="hc-v">बुद्धिहीन तनु जानिकै,सुमिरौं पवन-कुमार।<br>बल बुद्धि विद्या देहु मोहिं,हरहु कलेश विकार॥</div><div class="hc-v">जय हनुमान ज्ञान गुण सागर।<br>जय कपीस तिहुँ लोक उजागर॥</div><div class="hc-v">राम दूत अतुलित बल धामा।<br>अंजनि-पुत्र पवनसुत नामा॥</div><div class="hc-v">महावीर विक्रम बजरंगी।<br>कुमति निवार सुमति के संगी॥</div><div class="hc-v">कंचन बरन बिराज सुवेसा।<br>कानन कुण्डल कुंचित केसा॥</div><div class="hc-v">हाथ वज्र औ ध्वजा बिराजै।<br>काँधे मूँज जनेऊ साजै॥</div><div class="hc-v">शंकर सुवन केसरीनन्दन।<br>तेज प्रताप महा जग वन्दन॥</div><div class="hc-v">विद्यावान गुणी अति चातुर।<br>राम काज करिबे को आतुर॥</div><div class="hc-v">प्रभु चरित्र सुनिबे को रसिया।<br>राम लखन सीता मन बसिया॥</div><div class="hc-v">सूक्ष्म रुप धरि सियहिं दिखावा।<br>विकट रुप धरि लंक जरावा॥</div><div class="hc-v">भीम रुप धरि असुर संहारे।<br>रामचन्द्र के काज संवारे॥</div><div class="hc-v">लाय सजीवन लखन जियाये।<br>श्रीरघुवीर हरषि उर लाये॥</div><div class="hc-v">रघुपति कीन्ही बहुत बड़ाई।<br>तुम मम प्रिय भरतहि सम भाई॥</div><div class="hc-v">सहस बदन तुम्हरो यश गावैं।<br>अस कहि श्री पति कंठ लगावैं॥</div><div class="hc-v">सनकादिक ब्रह्मादि मुनीसा।<br>नारद सारद सहित अहीसा॥</div><div class="hc-v">जम कुबेर दिकपाल जहां ते।<br>कवि कोबिद कहि सके कहां ते॥</div><div class="hc-v">तुम उपकार सुग्रीवहिं कीन्हा।<br>राम मिलाय राज पद दीन्हा॥</div><div class="hc-v">तुम्हरो मन्त्र विभीषन माना।<br>लंकेश्वर भये सब जग जाना॥</div><div class="hc-v">जुग सहस्र योजन पर भानू।<br>लील्यो ताहि मधुर फ़ल जानू॥</div><div class="hc-v">प्रभु मुद्रिका मेलि मुख माहीं।<br>जलधि लांघि गए अचरज नाहीं॥</div><div class="hc-v">दुर्गम काज जगत के जेते।<br>सुगम अनुग्रह तुम्हरे तेते॥</div><div class="hc-v">राम दुआरे तुम रखवारे।<br>होत न आज्ञा बिनु पैसारे॥</div><div class="hc-v">सब सुख लहै तुम्हारी सरना।<br>तुम रक्षक काहू को डरना॥</div><div class="hc-v">आपन तेज सम्हारो आपै।<br>तीनों लोक हांक तें कांपै॥</div><div class="hc-v">भूत पिशाच निकट नहिं आवै।<br>महावीर जब नाम सुनावै॥</div><div class="hc-v">नासै रोग हरै सब पीरा।<br>जपत निरंतर हनुमत बीरा॥</div><div class="hc-v">संकट ते हनुमान छुड़ावै।<br>मन क्रम वचन ध्यान जो लावै॥</div><div class="hc-v">सब पर राम तपस्वी राजा।<br>तिन के काज सकल तुम साजा॥</div><div class="hc-v">और मनोरथ जो कोई लावै।<br>सोइ अमित जीवन फ़ल पावै॥</div><div class="hc-v">चारों जुग परताप तुम्हारा।<br>है परसिद्ध जगत उजियारा॥</div><div class="hc-v">साधु सन्त के तुम रखवारे।<br>असुर निकन्दन राम दुलारे॥</div><div class="hc-v">अष्ट सिद्धि नवनिधि के दाता।<br>अस बर दीन जानकी माता॥</div><div class="hc-v">राम रसायन तुम्हरे पासा।<br>सदा रहो रघुपति के दासा॥</div><div class="hc-v">तुम्हरे भजन राम को पावै।<br>जनम जनम के दुख बिसरावै॥</div><div class="hc-v">अन्तकाल रघुबर पुर जाई।<br>जहाँ जन्म हरि-भक्त कहाई॥</div><div class="hc-v">और देवता चित्त न धरई।<br>हनुमत सेई सर्व सुख करई॥</div><div class="hc-v">संकट कटै मिटै सब पीरा।<br>जो सुमिरै हनुमत बलबीरा॥</div><div class="hc-v">जय जय जय हनुमान गोसाई।<br>कृपा करहु गुरुदेव की नाई॥</div><div class="hc-v">जो शत बार पाठ कर कोई।<br>छूटहिं बंदि महा सुख होई॥</div><div class="hc-v">जो यह पढ़ै हनुमान चालीसा।<br>होय सिद्धि साखी गौरीसा॥</div><div class="hc-v">तुलसीदास सदा हरि चेरा।<br>कीजै नाथ हृदय महँ डेरा॥</div><div class="hc-v">पवनतनय संकट हरन,मंगल मूरति रुप।<br>राम लखन सीता सहित,हृदय बसहु सुर भूप॥</div></div>
-  </details>
+  <p style="color:var(--text-dim);margin-top:14px">चालीसा और आरती का पूरा पाठ <a href="stotra.html" style="color:var(--accent)">अलग पेज पर</a> है →</p>
+  
 </div></section>
 
 <!-- CONTACT -->
@@ -765,39 +734,18 @@ $("#skillsWrap").innerHTML = DATA.skills.map(x =>
   `<div class="card"><div class="ico">${x.ico||"💡"}</div><h4>${esc(x.name)}</h4><p>${esc(x.desc)}</p>${x.yt?`<button class="say-btn" data-yt="${x.yt}">&#9654; सुनें</button>`:""}</div>`).join("");
 
 // gita
-$("#gitaWrap").innerHTML = (DATA.gita||[]).map(g =>
-  `<details class="gita-ch"><summary><span class="gch">Adhyay ${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${g.verses} shlok</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary>
-   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
-   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
-   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div></div>`).join("")}
-   </div></details>`).join("");
+
 
 // rigveda
-$("#rigWrap").innerHTML = (DATA.rigveda||[]).map(g =>
-  `<details class="gita-ch"><summary><span class="gch">Mandal ${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${g.suktas} sukt · ${g.verses} mantra</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary>
-   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
-   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
-   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div></div>`).join("")}
-   </div></details>`).join("");
+
 
 // puran
-$("#purWrap").innerHTML = (DATA.purana||[]).map(g =>
-  `<details class="gita-ch"><summary><span class="gch">${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${g.verses} shlok</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary>
-   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
-   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
-   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div></div>`).join("")}
-   </div></details>`).join("");
+
 
 // upanishad
-$("#upWrap").innerHTML = (DATA.upanishad||[]).map(g =>
-  `<details class="gita-ch"><summary><span class="gch">${g.ch}</span><b>${esc(g.name)}</b><span class="gv">${esc(g.veda||"")}</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary>
-   <div class="gita-body"><p class="gsum">${esc(g.summary)}</p>
-   ${(g.parts||[]).map(p=>`<div class="gpart"><h5>${esc(p.t)}</h5><p>${esc(p.d)}</p></div>`).join("")}
-   ${(g.shlok||[]).map(x=>`<div class="gshlok"><div class="skt">${esc(x.s)}</div><div class="hi">${esc(x.h||x.m)}</div><div class="mean">${esc(x.m)}</div></div>`).join("")}
-   </div></details>`).join("");
 
-$("#upListWrap").innerHTML = (DATA.upanishadList||[]).map((n,i)=>
-  `<span style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:4px 10px;font-size:.8rem">${i+1}. ${esc(n)}</span>`).join("");
+
+
 
 // gallery + filters
 const cats = ["All", ...new Set(DATA.gallery.map(g => g.cat).filter(Boolean))];
@@ -866,7 +814,7 @@ navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => na
 
 // theme
 const themeBtn = $("#themeBtn");
-if (localStorage.getItem("theme") === "light"){ document.body.classList.add("light"); themeBtn.textContent = "☀️"; }
+(function(){ var t=localStorage.getItem("theme"); if(!t){ t = (window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark"; } if(t==="light"){ document.body.classList.add("light"); themeBtn.textContent="☀️"; } })();
 themeBtn.addEventListener("click", () => {
   document.body.classList.toggle("light");
   const isLight = document.body.classList.contains("light");
@@ -1545,80 +1493,7 @@ document.querySelectorAll('.paste-btn').forEach(function(btn){
 </style>
 
 
-<script>
-/* ---------- पूरा गीता (700 श्लोक) ---------- */
-(function(){
-  var wrap=document.getElementById("gitaFullWrap"); if(!wrap) return;
-  __loadData('GITA_FULL','data-gita.js').then(function(){
-  var byCh={}; GITA_FULL.forEach(function(v){ var c=+v.i.split(".")[0]; (byCh[c]=byCh[c]||[]).push(v); });
-  var html="";
-  for(var c=1;c<=18;c++){
-    var n=(byCh[c]||[]).length;
-    html += '<details class="gita-ch gf-ch" data-ch="'+c+'"><summary><span class="gch">अध्याय '+c+'</span><b>'+n+' श्लोक</b><span class="gv">पूरा पाठ</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary><div class="gita-body gf-body"></div></details>';
-  }
-  wrap.innerHTML=html;
-  wrap.addEventListener("toggle", function(e){
-    var d=e.target; if(!d.classList||!d.classList.contains("gf-ch")) return;
-    if(d.dataset.done) return; d.dataset.done="1";
-    var vs=byCh[+d.dataset.ch]||[];
-    d.querySelector(".gf-body").innerHTML = vs.map(function(v){
-      var say=(v.s+" "+v.m).replace(/"/g,"&quot;");
-      return '<div class="gverse"><div class="gv-id">'+v.i+'<button class="cp-btn" title="कॉपी करो">&#128203;</button></div><div class="gv-s">'+v.s+'</div><div class="gv-m">'+v.m+'</div></div>';
-    }).join("");
-  }, true);
-  });
-})();
 
-/* ---------- पूरा ऋग्वेद (10,552 मंत्र + हिंदी अर्थ) ---------- */
-(function(){
-  var wrap=document.getElementById("rvFullWrap"); if(!wrap) return;
-  function b64bytes(b){ var bin=atob(b), n=bin.length, a=new Uint8Array(n); for(var i=0;i<n;i++) a[i]=bin.charCodeAt(i); return a; }
-  function esc(x){ return String(x).replace(/[&<>"]/g, function(m){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]; }); }
-  function clean(t){ return t.replace(/[\u0951\u0952\u1CD0-\u1CFF]/g,""); }
-  async function loadRV(){
-    var bytes=b64bytes((window.__RVDATA||"").trim());
-    if(typeof DecompressionStream==="undefined") throw new Error("no DS");
-    var st=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
-    return JSON.parse(await new Response(st).text());
-  }
-  __lazyRun('rigveda', function(){ __loadData('__RVDATA','data-rv.js').then(loadRV).then(function(RV){
-    window.RV_FULL=RV;
-    var html="";
-    RV.forEach(function(md){
-      var cnt=0; md.k.forEach(function(k){ cnt+=k[4].length; });
-      html += '<details class="gita-ch rv-m" data-m="'+md.m+'"><summary><span class="gch">मंडल '+md.m+'</span><b>'+md.k.length+' सूक्त · '+cnt+' मंत्र</b><span class="gv">पूरा पाठ</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary><div class="gita-body rv-mb"></div></details>';
-    });
-    wrap.innerHTML=html;
-    wrap.addEventListener("toggle", function(e){
-      var d=e.target; if(!d.classList||!d.classList.contains("rv-m")) return;
-      if(d.dataset.done) return; d.dataset.done="1";
-      var md=null; RV.forEach(function(x){ if(x.m==d.dataset.m) md=x; });
-      if(!md) return;
-      var body=d.querySelector(".rv-mb");
-      body.innerHTML = md.k.map(function(k){
-        return '<details class="rvsuk"><summary>सूक्त '+k[0]+' — '+k[4].length+' मंत्र</summary><div class="rvsukb"></div></details>';
-      }).join("");
-      body.querySelectorAll(".rvsuk").forEach(function(sd,idx){
-        sd.addEventListener("toggle", function(){
-          if(sd.dataset.done) return; sd.dataset.done="1";
-          var k=md.k[idx];
-          var head='<div class="rvh">ऋषि: '+esc(k[1])+' · देवता: '+esc(k[2])+' · छंद: '+esc(k[3])+'</div>';
-          var ms=k[4].map(function(v,mi){
-            var say=clean(v[0]+" "+v[1]).replace(/"/g,"&quot;");
-            return '<div class="rvm"><b style="color:var(--accent,#ff9933);font-size:.8rem">'+(mi+1)+'.</b> <button class="cp-btn" title="कॉपी करो">&#128203;</button> '+esc(v[0])+
-                   (v[1]?'<div class="rvh" style="color:var(--text-dim)">'+esc(v[1])+'</div>':'')+
-                   '</div>';
-          }).join("");
-          sd.querySelector(".rvsukb").innerHTML=head+ms;
-        });
-      });
-    }, true);
-  }).catch(function(){
-    wrap.innerHTML='<p style="color:var(--text-dim)">ऋग्वेद डेटा लोड नहीं हुआ — ब्राउज़र अपडेट करें।</p>';
-  });
-  });
-})();
-</script>
 
 <style>
 @media print{
@@ -1735,145 +1610,13 @@ document.querySelectorAll('.paste-btn').forEach(function(btn){
 </script>
 
 
-<script>
-/* ---------- 108 उपनिषद — पूरा पाठ ---------- */
-(function(){
-  var wrap=document.getElementById("upFullWrap"); if(!wrap) return;
-  function b64bytes(b){ var bin=atob(b), n=bin.length, a=new Uint8Array(n); for(var i=0;i<n;i++) a[i]=bin.charCodeAt(i); return a; }
-  function esc(x){ return String(x).replace(/[&<>"]/g, function(m){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]; }); }
-  async function loadUP(){
-    var bytes=b64bytes((window.__UPDATA||"").trim());
-    if(typeof DecompressionStream==="undefined") throw new Error("no DS");
-    var st=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
-    return JSON.parse(await new Response(st).text());
-  }
-  __lazyRun('upanishad', function(){ __loadData('__UPDATA','data-up.js').then(loadUP).then(function(UP){
-    window.UP_FULL=UP;
-    var html="";
-    UP.forEach(function(u,idx){
-      html += '<details class="gita-ch up-u" data-i="'+idx+'"><summary><span class="gch">'+(idx+1)+'</span><b>'+esc(u.n)+' उपनिषद</b><span class="gv">'+u.t.length+' मंत्र</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary><div class="gita-body up-b"></div></details>';
-    });
-    wrap.innerHTML=html;
-    wrap.addEventListener("toggle", function(e){
-      var d=e.target; if(!d.classList||!d.classList.contains("up-u")) return;
-      if(d.dataset.done) return; d.dataset.done="1";
-      var u=UP[+d.dataset.i];
-      var head=u.v? '<div class="rvh">वेद: '+esc(u.v)+'</div>' : '';
-      d.querySelector(".up-b").innerHTML = head + u.t.map(function(t,i){
-        return '<div class="rvm"><b style="color:var(--accent,#ff9933);font-size:.8rem">'+(i+1)+'.</b> '+esc(t)+'</div>';
-      }).join("");
-    }, true);
-  }).catch(function(){
-    wrap.innerHTML='<p style="color:var(--text-dim)">उपनिषद डेटा लोड नहीं हुआ — ब्राउज़र अपडेट करें।</p>';
-  });
-  });
-})();
-</script>
-<script>
-/* ---------- 18 पुराण — पूरा पाठ (lazy) ---------- */
-(function(){
-  var wrap=document.getElementById("purFullWrap"); if(!wrap) return;
-  var btn=document.getElementById("purLoadBtn");
-  if(!btn) return;
-  function b64bytes(b){ var bin=atob(b), n=bin.length, a=new Uint8Array(n); for(var i=0;i<n;i++) a[i]=bin.charCodeAt(i); return a; }
-  function esc(x){ return String(x).replace(/[&<>"]/g, function(m){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]; }); }
-  async function loadPUR(){
-    var bytes=b64bytes((window.__PURDATA||"").trim());
-    if(typeof DecompressionStream==="undefined") throw new Error("no DS");
-    var st=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
-    return JSON.parse(await new Response(st).text());
-  }
-  var loaded=false;
-  btn.addEventListener("click", async function(){
-    if(loaded) return;
-    btn.textContent="लोड हो रहा है...";
-    try{
-      await __loadData('__PURDATA','data-pur.js');
-      var PUR=await loadPUR();
-      window.PUR_FULL=PUR;
-      var html="";
-      PUR.forEach(function(p,idx){
-        var vc=0; p.ch.forEach(function(c){ vc+=c[1].length; });
-        html += '<details class="gita-ch pur-p" data-i="'+idx+'"><summary><span class="gch">'+(idx+1)+'</span><b>'+esc(p.n)+'</b><span class="gv">'+p.ch.length+' अध्याय · '+vc+' श्लोक</span><button class="pdf-part" title="इसका PDF डाउनलोड करो">&#128196; PDF</button></summary><div class="gita-body pur-b"></div></details>';
-      });
-      wrap.innerHTML=html;
-      wrap.addEventListener("toggle", function(e){
-        var d=e.target; if(!d.classList||!d.classList.contains("pur-p")) return;
-        if(d.dataset.done) return; d.dataset.done="1";
-        var p=PUR[+d.dataset.i];
-        var body=d.querySelector(".pur-b");
-        body.innerHTML = p.ch.map(function(c,ci){
-          return '<details class="rvsuk pur-c"><summary>अध्याय '+esc(c[0])+' — '+c[1].length+' श्लोक</summary><div class="pur-cb"></div></details>';
-        }).join("");
-        body.querySelectorAll(".pur-c").forEach(function(cd,ci){
-          cd.addEventListener("toggle", function(){
-            if(cd.dataset.done) return; cd.dataset.done="1";
-            cd.querySelector(".pur-cb").innerHTML = p.ch[ci][1].map(function(t,i){
-              return '<div class="rvm"><b style="color:var(--accent,#ff9933);font-size:.8rem">'+(i+1)+'.</b> '+esc(t)+'</div>';
-            }).join("");
-          });
-        });
-      }, true);
-      loaded=true;
-      btn.textContent="✔ पूरा पाठ खुल गया (ऊपर देखो)";
-    }catch(err){
-      btn.textContent="डेटा लोड नहीं हुआ — ब्राउज़र अपडेट करें";
-    }
-  });
-})();
-</script>
 
 
-<script>
-(function(){
-  var IDS=["gita","rigveda","purana","upanishad"];
-  var btns=[].slice.call(document.querySelectorAll(".gt-btn"));
-  function show(id){
-    if(IDS.indexOf(id)<0) return;
-    IDS.forEach(function(x){ var s=document.getElementById(x); if(s) s.classList.toggle("granth-hide", x!==id); });
-    btns.forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-gt")===id); });
-  }
-  btns.forEach(function(b){
-    b.addEventListener("click", function(){
-      show(b.getAttribute("data-gt"));
-      var s=document.getElementById(b.getAttribute("data-gt"));
-      if(s) setTimeout(function(){ s.scrollIntoView({behavior:"smooth", block:"start"}); }, 30);
-    });
-  });
-  document.querySelectorAll('a[href="#gita"],a[href="#rigveda"],a[href="#upanishad"],a[href="#purana"]').forEach(function(a){
-    a.addEventListener("click", function(){ show(a.getAttribute("href").slice(1)); });
-  });
-  window.addEventListener("hashchange", function(){ show(location.hash.slice(1)); });
-  show(location.hash.slice(1) || "gita");
-})();
-</script>
 
-<script>
-(function(){
-  function pdfPart(d){
-    if(!d) return;
-    d.open=true;
-    d.querySelectorAll("details").forEach(function(x){ x.open=true; });
-    setTimeout(function(){
-      var holder=document.getElementById("printOnly");
-      if(!holder){ holder=document.createElement("div"); holder.id="printOnly"; document.body.appendChild(holder); }
-      holder.innerHTML="";
-      var c=d.cloneNode(true);
-      c.querySelectorAll("details").forEach(function(x){ x.open=true; });
-      holder.appendChild(c);
-      document.body.classList.add("printing-node");
-      setTimeout(function(){ window.print(); }, 300);
-      window.onafterprint=function(){ document.body.classList.remove("printing-node"); holder.innerHTML=""; window.onafterprint=null; };
-    }, 900);
-  }
-  document.addEventListener("click", function(e){
-    var b=e.target.closest?e.target.closest(".pdf-part"):null;
-    if(!b) return;
-    e.preventDefault(); e.stopPropagation();
-    pdfPart(b.closest("details"));
-  });
-})();
-</script>
+
+
+
+
 
 <div id="installBar">
   <div class="ib-txt">&#128242; <b>ऐप डाउनलोड करो</b><span>होम स्क्रीन पर लगाओ — ऑफलाइन भी चलेगा</span></div>
@@ -2011,5 +1754,124 @@ document.querySelectorAll('.paste-btn').forEach(function(btn){
   });
 })();
 </script>
+
+<script>
+(function(){
+  /* ---------- bookmarks ---------- */
+  function getBk(){ try{ return JSON.parse(localStorage.getItem('bookmarks')||'[]'); }catch(e){ return []; } }
+  function setBk(a){ try{ localStorage.setItem('bookmarks', JSON.stringify(a)); }catch(e){} }
+  function shlokText(el){
+    var box=el.closest('.gverse')||el.closest('.rvm');
+    if(!box) return '';
+    return box.innerText.replace(/\u{1F4CB}|\u2B50|\u{1F5BC}\uFE0F?/gu,'').replace(/\n{2,}/g,'\n').trim();
+  }
+  document.addEventListener('click', function(e){
+    var b=e.target.closest?e.target.closest('.bk-btn'):null;
+    if(!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var txt=shlokText(b); if(!txt) return;
+    var a=getBk(); var i=a.indexOf(txt);
+    if(i>=0){ a.splice(i,1); b.style.opacity=.45; } else { a.push(txt); b.style.opacity=1; }
+    setBk(a);
+    b.textContent = (i>=0) ? '\u2606' : '\u2B50';
+  });
+
+  /* bookmark list modal */
+  var bkBtn=document.getElementById('bkBtn');
+  if(bkBtn) bkBtn.addEventListener('click', function(){
+    var box=document.getElementById('bkBox'); if(!box) return;
+    var a=getBk();
+    box.querySelector('.bk-list').innerHTML = a.length
+      ? a.map(function(t){ return '<div class="bk-item">'+t.replace(/</g,'&lt;')+'</div>'; }).join('')
+      : '<p style="color:var(--text-dim)">अभी कोई बुकमार्क नहीं। किसी श्लोक पर ⭐ दबाओ।</p>';
+    box.classList.add('open');
+  });
+  var bkBox=document.getElementById('bkBox');
+  if(bkBox) bkBox.addEventListener('click', function(e){ if(e.target===bkBox || e.target.id==='bkClose') bkBox.classList.remove('open'); });
+
+  /* ---------- shlok image share ---------- */
+  function wrapText(ctx, text, x, y, maxW, lh){
+    var words=text.split(/\s+/), line='', yy=y;
+    for(var i=0;i<words.length;i++){
+      var test=line+words[i]+' ';
+      if(ctx.measureText(test).width>maxW && line){ ctx.fillText(line.trim(), x, yy); line=words[i]+' '; yy+=lh; }
+      else line=test;
+    }
+    if(line) ctx.fillText(line.trim(), x, yy);
+    return yy+lh;
+  }
+  document.addEventListener('click', function(e){
+    var b=e.target.closest?e.target.closest('.sh-btn'):null;
+    if(!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var txt=shlokText(b); if(!txt) return;
+    var c=document.createElement('canvas'); c.width=1080; c.height=1080;
+    var x=c.getContext('2d');
+    var g=x.createLinearGradient(0,0,0,1080);
+    g.addColorStop(0,'#1a0f08'); g.addColorStop(1,'#2a1608');
+    x.fillStyle=g; x.fillRect(0,0,1080,1080);
+    x.strokeStyle='#ff9933'; x.lineWidth=4; x.strokeRect(24,24,1032,1032);
+    x.fillStyle='#ffb347'; x.font='bold 84px serif'; x.textAlign='center';
+    x.fillText('ॐ', 540, 140);
+    x.textAlign='left';
+    x.fillStyle='#f7ebd6'; x.font='44px serif';
+    wrapText(x, txt, 80, 260, 920, 64);
+    x.textAlign='center'; x.fillStyle='#c9a97a'; x.font='34px serif';
+    x.fillText('सनातन धर्म — pratibhargd16-afk.github.io/Myweb', 540, 1010);
+    c.toBlob(function(blob){
+      if(!blob) return;
+      var f=new File([blob], 'shlok.png', {type:'image/png'});
+      if(navigator.canShare && navigator.canShare({files:[f]})){
+        navigator.share({files:[f], title:'श्लोक', text:txt}).catch(function(){});
+      } else {
+        var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='shlok.png'; a.click();
+        setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+      }
+    }, 'image/png');
+  });
+
+  /* ---------- reading progress (gita chapters) ---------- */
+  function markRead(ch){
+    try{
+      var r=JSON.parse(localStorage.getItem('gitaRead')||'[]');
+      if(r.indexOf(ch)<0){ r.push(ch); localStorage.setItem('gitaRead', JSON.stringify(r)); }
+      var el=document.getElementById('gitaProgress');
+      if(el) el.textContent='पढ़े गए अध्याय: '+r.length+' / 18';
+    }catch(e){}
+  }
+  document.addEventListener('toggle', function(e){
+    var d=e.target;
+    if(d && d.classList && d.classList.contains('gf-ch')) markRead(d.getAttribute('data-ch'));
+  }, true);
+  (function(){
+    var el=document.getElementById('gitaProgress');
+    if(el){ try{ el.textContent='पढ़े गए अध्याय: '+(JSON.parse(localStorage.getItem('gitaRead')||'[]').length)+' / 18'; }catch(e){} }
+  })();
+
+  /* ---------- voice search ---------- */
+  var micBtn=document.getElementById('micBtn');
+  if(micBtn){
+    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(!SR){ micBtn.style.display='none'; }
+    else micBtn.addEventListener('click', function(){
+      var r=new SR(); r.lang='hi-IN'; r.interimResults=false; r.maxAlternatives=1;
+      micBtn.textContent='🎙️';
+      r.onresult=function(ev){
+        var t=ev.results[0][0].transcript;
+        var inp=document.getElementById('searchInput');
+        inp.value=t; inp.dispatchEvent(new Event('input'));
+        micBtn.textContent='🎤';
+      };
+      r.onerror=function(){ micBtn.textContent='🎤'; };
+      r.onend=function(){ micBtn.textContent='🎤'; };
+      try{ r.start(); }catch(e){}
+    });
+  }
+})();
+</script>
+
+<button id="bkBtn" title="मेरे बुकमार्क">&#11088; बुकमार्क</button>
+<div id="bkBox" class="bk-box"><div class="bk-in"><button id="bkClose">&#10005;</button><b>मेरे बुकमार्क</b><div class="bk-list"></div></div></div>
+
 </body>
 </html>
