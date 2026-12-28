@@ -238,11 +238,11 @@
   .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:7px 24px;flex-wrap:wrap}
 
   @media (max-width:900px){
-    .nav-links{display:none}
-    .nav-links.open{display:flex;position:absolute;top:66px;left:0;right:0;background:var(--bg-soft);flex-direction:column;gap:0;border-bottom:1px solid var(--border);padding:8px 0;z-index:60}
-    .nav-links.open a{padding:12px 24px;width:100%}
-    .nav-links.open .drop-menu{position:static;display:block;box-shadow:none;border:none;background:transparent}
-    .hamburger{display:block}
+    .nav{flex-wrap:wrap;height:auto;padding:8px 0}
+    .nav-links{display:flex;width:100%;overflow-x:auto;gap:14px;padding:6px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .nav-links::-webkit-scrollbar{display:none}
+    .nav-links a{white-space:nowrap;font-size:.85rem}
+    .drop-menu{right:auto;left:0}
     .hero-grid{grid-template-columns:1fr}
   }
 
@@ -367,6 +367,15 @@ section.granth-hide{display:none !important}
 #micBtn{background:none;border:none;color:var(--accent);font-size:1.1rem;cursor:pointer;padding:6px 10px}
 @media print{#bkBtn,.bk-box{display:none !important}}
 </style>
+
+<style>
+.pg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.pg-card{display:block;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;text-align:center;transition:transform .2s,box-shadow .2s}
+.pg-card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(255,153,51,.25)}
+.pg-ico{font-size:2rem;margin-bottom:6px}
+.pg-card h3{font-size:1.05rem;margin-bottom:4px}
+.pg-card p{color:var(--text-dim);font-size:.82rem}
+</style>
 </head>
 <body>
 
@@ -403,10 +412,13 @@ section.granth-hide{display:none !important}
     <div class="logo">🕉️ सनातन<span>.</span></div>
     <nav class="nav-links" id="navLinks">
       <a href="#home">होम</a>
+      <a href="granth.html">ग्रंथ</a>
+      <a href="stotra.html">स्तोत्र</a>
+      <a href="shantikunj.html">शांतिकुंज</a>
+      <a href="news.html">आज की जानकारी</a>
       <a href="#about">सनातन</a>
       <a href="#skills">मंत्र</a>
       <a href="#gallery">गैलरी</a>
-      <a href="granth.html">ग्रंथ</a>
       <a href="#japa">जाप</a>
       <a href="#hobbies">त्योहार</a>
       <a href="#contact">संपर्क</a>
@@ -414,19 +426,13 @@ section.granth-hide{display:none !important}
         <button id="moreBtn">अधिक ▾</button>
         <span class="drop-menu" id="moreMenu">
           <a href="#shlok">आज का श्लोक</a>
-          <a href="granth.html">गीता · ऋग्वेद · पुराण · उपनिषद</a>
-          
-          
           <a href="#thoughts">विचार</a>
           <a href="#journey">युग</a>
           <a href="#team">त्रिदेव</a>
           <a href="#favourites">प्रसाद</a>
           <a href="#quotes">गीता वचन</a>
           <a href="#faq">FAQ</a>
-          <a href="stotra.html">स्तोत्र</a>
-          <a href="stotra.html">स्तोत्र</a>
-          <a href="news.html">आज की जानकारी</a>
-          <a href="shantikunj.html">शांतिकुंज</a>
+          <a href="#downloads">स्तोत्र संग्रह</a>
           <a href="#guestbook">गेस्टबुक</a>
         </span>
       </span>
@@ -440,7 +446,6 @@ section.granth-hide{display:none !important}
       <button class="icon-btn" id="themeBtn" title="Light / Dark">🌙</button>
       <button class="icon-btn" id="ownerBtn" title="Owner Panel" style="display:none">⚙️</button>
       <button class="icon-btn" id="logoutBtn" title="Logout" style="display:none">🔓</button>
-      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
@@ -477,6 +482,34 @@ section.granth-hide{display:none !important}
     </div>
   </div>
 </section>
+
+<!-- PAGES -->
+<section id="pages"><div class="wrap reveal">
+  <div class="sec-head"><h2>पेज चुनो</h2><p>नीचे दबाओ और दूसरा पेज खुलेगा</p></div>
+  <div class="pg-grid">
+    <a class="pg-card" href="granth.html">
+      <div class="pg-ico">&#128214;</div>
+      <h3>ग्रंथ</h3>
+      <p>गीता · ऋग्वेद · पुराण · उपनिषद</p>
+    </a>
+    <a class="pg-card" href="stotra.html">
+      <div class="pg-ico">&#128330;</div>
+      <h3>स्तोत्र</h3>
+      <p>चालीसा · आरती — पूरा पाठ</p>
+    </a>
+    <a class="pg-card" href="shantikunj.html">
+      <div class="pg-ico">&#128332;</div>
+      <h3>शांतिकुंज</h3>
+      <p>हरिद्वार · गायत्री परिवार</p>
+    </a>
+    <a class="pg-card" href="news.html">
+      <div class="pg-ico">&#128240;</div>
+      <h3>आज की जानकारी</h3>
+      <p>रोज़ नई बात + समाचार</p>
+    </a>
+  </div>
+</div></section>
+
 
 <!-- STATS -->
 <!-- GAYATRI MANTRA (sabse upar) -->
@@ -805,8 +838,7 @@ $("#dlWrap").innerHTML = DATA.downloads.map(d =>
 setInterval(() => { $("#clock").textContent = new Date().toLocaleString("en-IN", { dateStyle:"medium", timeStyle:"short" }); }, 1000);
 
 // mobile menu + more dropdown
-const hamburger = $("#hamburger"), navLinks = $("#navLinks");
-hamburger.addEventListener("click", () => navLinks.classList.toggle("open"));
+
 const moreBtn = $("#moreBtn"), moreMenu = $("#moreMenu");
 moreBtn.addEventListener("click", e => { e.stopPropagation(); moreMenu.classList.toggle("open"); });
 document.addEventListener("click", () => moreMenu.classList.remove("open"));
